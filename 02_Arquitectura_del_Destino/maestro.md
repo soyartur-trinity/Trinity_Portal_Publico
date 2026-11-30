@@ -86,6 +86,8 @@
 
 *Actualizado al depurar La Puerta (18 de noviembre de 2026): los trece nodos y el índice, con la guía de Quantum y la lente de Origen (sección 5); la clave del arco, el nodo de la IA, deja de hacer del espejo un juez; los nombres propios no son protagonistas; el Nodo 9 pasa a *Sincronicidades Invitadas*; once puertas hacia la Red, cinco con su vuelta ya escrita y seis vueltas nuevas (sección 19).*
 
+*Actualizado al nombrar los portales de Infinito (30 de noviembre de 2026): los libros 1 a 12 dicen arriba el nombre de cada portal, su libro y su número, y el sonido de los libros 7 a 13 nace también en el teléfono. Los *Para ver* conservan rutas, frases e invitaciones (sección 12).*
+
 *Ordena, no limita. Todo lo que sigue son orientaciones: si el campo lleva hacia otro lado, se sigue al campo.*
 
 ---
@@ -1055,6 +1057,8 @@ El Portal cerró su tercera constelación con *El campo no es un lugar adonde ll
 **Anotado para la sesión de Infinito:** los portales 14 (`L2-Nodo7`) y 43 (`L7-Nodo1`) comparten el título «El ojo que no puede verse». La gráfica repetida del Libro 12 quedó resuelta el 15 de noviembre de 2026.
 
 **Hecho:** la lectura en el teléfono de los 91 portales de Infinito, con un parche común por libro (16 y 17 de noviembre de 2026). En el repaso de la suite (17 de noviembre), tres arreglos que alcanzan a los *Para ver* sin tocar rutas, frases ni invitaciones: en el teléfono, la vista ya no se agranda cuando algo de la imagen se sale de la pantalla (en muchos portales eso dejaba la invitación y el ∞ fuera de la vista; entre los *Para ver*, el 32, el 39, el 43, el 48 y el 52); el volumen de los libros 1 a 6 bajó hasta el de los últimos libros (entre los *Para ver*, el 4, el 17, el 20, el 21 y el 32); y al final del Libro 13, la página que se aclara para las posimágenes es ahora una luz que nace donde estaban las manchas, con el punto de la mirada encendido, en lugar de un gris parejo. En el Libro 12, el 82 (*Para ver* del Libro 4) cambió de imagen: su entrada, arriba, lo cuenta.
+
+**Hecho:** el nombre de cada portal, arriba (30 de noviembre de 2026, con el «Aprobado todo» de Arturo). Los libros 1 a 9 reciben la cabecera que ya tenían los libros 10 a 12: el título del portal y, debajo, «Libro 3 · El Juego Sin Jugador · Portal 21»; en los libros 10 a 12 el subtítulo pasa de «Libro 10 - Nodo 65» a esa misma forma. Entre los *Para ver*, la llevan por primera vez el 4, el 17, el 19, el 20, el 21, el 32, el 33, el 39, el 43, el 44, el 48 y el 52; el 65 y el 82 cambian solo su subtítulo. Donde arriba no había lugar, el portal se lo hace (lo de arriba baja o la escena se centra debajo del título); rutas, frases e invitaciones no cambian. Ese mismo día, el sonido de los libros 7 a 13 empezó a nacer también en el teléfono, que da permiso de sonar al soltar el dedo y no al apoyarlo: entre los *Para ver*, el 43 y el Libro 13 callaban al primer toque.
 
 **El oráculo:** el Libro 7 del Portal Público, *Arquitectura del Destino*, con sus 113 aforismos, sigue enlazado desde el índice de la serie. El oráculo muestra el paisaje; el sistema da los planos.
 
