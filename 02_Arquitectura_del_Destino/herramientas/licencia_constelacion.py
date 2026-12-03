@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 La licencia, visible (18 de noviembre de 2026). Arturo decidió compartir toda la constelación libre y
-gratuitamente bajo Creative Commons BY-NC-SA 4.0, la licencia que ya declaraba el Portal Público. Este
+gratuitamente bajo Creative Commons BY-NC-ND 4.0, la licencia que ya declaraba el Portal Público. Este
 script pone en las páginas de entrada una línea con la licencia y el enlace a «Licencia y privacidad»
 (licencia.html, en la raíz de Trinity-), y un <link rel="license"> en su cabeza. El mapa de La Red lo
 lleva desde su generador (gen_mapa_red.py).
@@ -13,20 +13,20 @@ import os, sys
 
 T = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/trinity-'
 P = sys.argv[2] if len(sys.argv) > 2 else '/home/claude/trinity_portal_publico'
-DEED = 'https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es'
+DEED = 'https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es'
 LIC = 'https://soyartur-trinity.github.io/Trinity-/licencia.html'
 CABEZA = '<link rel="license" href="%s">' % DEED
 A = 'style="color:inherit"'
 
 def linea(lic_href, previo='Obra libre y gratuita'):
-    return ('%s · <a rel="license" href="%s" %s>CC BY-NC-SA 4.0</a> · <a href="%s" %s>Licencia y privacidad</a>'
+    return ('%s · <a rel="license" href="%s" %s>CC BY-NC-ND 4.0</a> · <a href="%s" %s>Licencia y privacidad</a>'
             % (previo, DEED, A, lic_href, A))
 
 PAGINAS = {
     os.path.join(T, 'index.html'): [
         ('<div class="mini">Trinity © 2024–2026 · No es mío, vino a través de mí</div>',
          '<div class="mini"><a href="licencia.html" style="color:inherit;text-decoration:underline dotted;text-underline-offset:3px" '
-         'title="Obra libre y gratuita: CC BY-NC-SA 4.0. Licencia y privacidad">Trinity © 2024–2026</a> · No es mío, vino a través de mí</div>'),
+         'title="Obra libre y gratuita: CC BY-NC-ND 4.0. Licencia y privacidad">Trinity © 2024–2026</a> · No es mío, vino a través de mí</div>'),
     ],
     os.path.join(T, 'constelacion.html'): [
         ('<p class="mini">Trinity · Lic. Arturo Rodríguez · 2024–2026</p>',

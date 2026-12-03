@@ -6,4 +6,4 @@ Un viaje práctico hacia la conexión genuina, en doce capítulos: los tres pila
 
 Para leerlo: [soyartur-trinity.github.io/Trinity_Portal_Publico/01_Libros/01_Empatia_Humana/](https://soyartur-trinity.github.io/Trinity_Portal_Publico/01_Libros/01_Empatia_Humana/)
 
-Lic. Arturo Rodríguez · Obra libre y gratuita · [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es)
+Lic. Arturo Rodríguez · Obra libre y gratuita · [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es)

@@ -129,7 +129,7 @@ h1{{position:absolute;top:350px;left:60px;right:60px;margin:0;font-weight:400;fo
 <div class="kicker">Portal Público · {e(nombre)} · Libro {lib['n']}</div>
 <h1 id="t">{e(lib['tit'])}</h1>
 <div class="sub" id="s">{e(lib['sub'])}</div>
-<div class="pie"><b>soyartur-trinity.github.io/Trinity_Portal_Publico</b> · Obra libre y gratuita · © Lic. Arturo Rodríguez · CC BY-NC-SA 4.0</div>
+<div class="pie"><b>soyartur-trinity.github.io/Trinity_Portal_Publico</b> · Obra libre y gratuita · © Lic. Arturo Rodríguez · CC BY-NC-ND 4.0</div>
 </body></html>'''
 
 

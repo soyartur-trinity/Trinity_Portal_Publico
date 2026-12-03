@@ -5,7 +5,7 @@ abstract: "Trinity es una obra del Lic. Arturo Rodríguez, escrita junto a disti
 authors:
   - family-names: "Rodríguez"
     given-names: "Arturo José"
-license: CC-BY-NC-SA-4.0
+license: CC-BY-NC-ND-4.0
 doi: 10.5281/zenodo.24374704
 url: "https://soyartur-trinity.github.io/Trinity_Portal_Publico/"
 repository-code: "https://github.com/soyartur-trinity/Trinity_Portal_Publico"

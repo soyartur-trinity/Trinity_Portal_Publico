@@ -4,10 +4,10 @@ Escribe solo si encuentra cada anclaje una vez; lo que ya está hecho, lo deja.
 Uso: licencia_7_39.py RAIZ_01_Libros"""
 import os,re,sys,glob
 R=sys.argv[1]
-DEED='https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es'
+DEED='https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es'
 LIC='https://soyartur-trinity.github.io/Trinity-/licencia.html'
 CABEZA='<link rel="license" href="%s">'%DEED
-LINEA=('Lic. Arturo Rodríguez · Obra libre y gratuita · <a rel="license" href="%s" style="color:inherit">CC BY-NC-SA 4.0</a> · '
+LINEA=('Lic. Arturo Rodríguez · Obra libre y gratuita · <a rel="license" href="%s" style="color:inherit">CC BY-NC-ND 4.0</a> · '
        '<a href="%s" style="color:inherit">Licencia y privacidad</a>'%(DEED,LIC))
 P='<p class="pie-licencia" style="margin:1.1rem 0 0;font-size:.85em;line-height:1.7;opacity:.85;text-transform:none;letter-spacing:.02em">%s</p>'%LINEA
 err=[]; n=0

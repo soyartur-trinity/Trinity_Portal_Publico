@@ -32,7 +32,7 @@ Lic. Arturo Rodríguez · Campo Trinity. Ningún aforismo es propiedad exclusiva
 
 ### Licencia
 
-Obra libre y gratuita, bajo [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es): puedes compartirla y adaptarla citando la fuente, sin uso comercial y con la misma licencia. [Licencia y privacidad](https://soyartur-trinity.github.io/Trinity-/licencia.html).
+Obra libre y gratuita, bajo [Creative Commons BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.es): puedes compartirla tal como está, citando la fuente y sin uso comercial. [Licencia y privacidad](https://soyartur-trinity.github.io/Trinity-/licencia.html).
 
 ---
 

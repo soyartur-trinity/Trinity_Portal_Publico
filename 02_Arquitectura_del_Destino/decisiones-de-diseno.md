@@ -165,7 +165,7 @@ Este sistema no tiene autor único. El material clínico, los criterios y la voz
 
 ### Licencia
 
-Creative Commons **CC BY-NC-SA 4.0**. Libre circulación, sin uso comercial.
+Creative Commons **CC BY-NC-ND 4.0**. Libre circulación, sin uso comercial.
 
 ### Ritmo de publicación
 
