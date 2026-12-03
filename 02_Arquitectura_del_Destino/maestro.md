@@ -1062,7 +1062,7 @@ El Portal cerró su tercera constelación con *El campo no es un lugar adonde ll
 
 **Hecho:** el nombre de cada portal, arriba (30 de noviembre de 2026, con el «Aprobado todo» de Arturo). Los libros 1 a 9 reciben la cabecera que ya tenían los libros 10 a 12: el título del portal y, debajo, «Libro 3 · El Juego Sin Jugador · Portal 21»; en los libros 10 a 12 el subtítulo pasa de «Libro 10 - Nodo 65» a esa misma forma. Entre los *Para ver*, la llevan por primera vez el 4, el 17, el 19, el 20, el 21, el 32, el 33, el 39, el 43, el 44, el 48 y el 52; el 65 y el 82 cambian solo su subtítulo. Donde arriba no había lugar, el portal se lo hace (lo de arriba baja o la escena se centra debajo del título); rutas, frases e invitaciones no cambian. Ese mismo día, el sonido de los libros 7 a 13 empezó a nacer también en el teléfono, que da permiso de sonar al soltar el dedo y no al apoyarlo: entre los *Para ver*, el 43 y el Libro 13 callaban al primer toque.
 
-**El oráculo:** el Libro 7 del Portal Público, *Arquitectura del Destino*, con sus 113 aforismos, sigue enlazado desde el índice de la serie. El oráculo muestra el paisaje; el sistema da los planos.
+**El oráculo:** el Libro 7 del Portal Público, *Arquitectura del Destino*, con sus 100 aforismos, sigue enlazado desde el índice de la serie. El oráculo muestra el paisaje; el sistema da los planos.
 
 ---
 

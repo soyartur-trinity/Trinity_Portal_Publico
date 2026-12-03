@@ -81,7 +81,7 @@ Tramos: Lo que vas a necesitar · Paso 1 · Tres pausas al día · Paso 2 · Cad
 - Puerta: Portal Público, Libro 18: Lo que se escapa · mismo repositorio
 - Puerta: Portal Público, Libro 28: El vacío · mismo repositorio
 - Puerta: Portal Público, Libro 39: El campo · mismo repositorio
-- Puerta: Portal Público, Libro 7: Arquitectura del Destino, el oráculo de 113 aforismos · mismo repositorio
+- Puerta: Portal Público, Libro 7: Arquitectura del Destino, el oráculo de 100 aforismos · mismo repositorio
 - Puerta: Trinity Origen, Libro VI: El Vacío Fértil · repositorio Trinity
 - Puerta: Trinity Infinito, Libro 1: Más allá del ser y no-ser · repositorio Trinity, entrada por el Nodo 1
 

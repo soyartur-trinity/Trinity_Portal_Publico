@@ -6,14 +6,14 @@
 
 Este repositorio contiene dos experiencias complementarias:
 
-1. **El libro (`index.html`)** : 113 aforismos organizados en 25 ejes temáticos. Puede leerse de forma lineal o por secciones. Cada aforismo incluye una pregunta para la reflexión personal o terapéutica.
+1. **El libro (`index.html`)** : 100 aforismos en 13 ejes. Puede leerse de forma lineal o por ejes. Cada aforismo habla por sí mismo.
 
-2. **El oráculo (`oraculo.html`)** : una experiencia interactiva de 3 umbrales (intención, pausa, revelación). Cada consulta devuelve un aforismo al azar con su geometría animada asociada y un sonido contemplativo. El campo escucha, pero no guarda nada.
+2. **El oráculo (`oraculo.html`)** : una experiencia interactiva de 3 umbrales (intención, pausa, revelación). Cada consulta devuelve un aforismo al azar con la geometría animada de su eje y un sonido contemplativo. El campo escucha, pero no guarda nada.
 
 ### Cómo usar
 
-- **Modo libro:** abre `index.html` en cualquier navegador. Explora las secciones desplegables. Lee los aforismos en el orden que quieras.
-- **Modo oráculo:** abre `oraculo.html`. Escribe una palabra, un nombre o una sensación (no se guarda). Espera 11 segundos. Recibe un aforismo y su pregunta. Puedes repetir el ciclo las veces que necesites.
+- **Modo libro:** abre `index.html` en cualquier navegador. Explora los ejes desplegables. Lee los aforismos en el orden que quieras.
+- **Modo oráculo:** abre `oraculo.html`. Escribe una palabra, un nombre o una sensación (no se guarda). Espera 11 segundos. Recibe un aforismo. Puedes repetir el ciclo las veces que necesites.
 
 ### Tecnologías
 
@@ -36,4 +36,4 @@ Obra libre y gratuita, bajo [Creative Commons BY-NC-ND 4.0](https://creativecomm
 
 ---
 
-*"El faro no apaga la tormenta. Pero te permite seguir navegando sin estrellarte contra las rocas de la desesperación."*
+*"El faro no apaga la tormenta. Te permite seguir navegando sin estrellarte."*
