@@ -776,8 +776,8 @@
   <div class="apertura" id="apertura">
     <p class="apertura-texto">
       Hay un instante<br>
-      entre lo que sentís<br>
-      y lo que hacés.<br><br>
+      entre lo que sientes<br>
+      y lo que haces.<br><br>
       Ese instante<br>
       es toda la libertad<br>
       que existe.
@@ -813,20 +813,16 @@
   <!-- Aforismo 1 -->
   <blockquote class="aforismo seccion" id="a1">
     <span class="aforismo-texto">
-      El observador no es un lugar al que llegás.<br>
-      Es un gesto que repetís.<br>
-      Se practica en lo pequeño:<br>
-      en el segundo antes de reaccionar,<br>
-      en la pausa entre lo que sentís<br>
-      y lo que decís.
+      El observador no es un lugar al que llegas.<br>
+      Es un gesto que repites.
     </span>
-    <cite class="aforismo-fuente">Arquitectura del Destino · Aforismo VIII</cite>
+    <cite class="aforismo-fuente">Arquitectura del Destino · Aforismo XVIII</cite>
   </blockquote>
 
   <!-- La pausa interactiva -->
   <div class="pausa-interactiva seccion" id="pausa">
     <div class="pausa-contenedor">
-      <span class="pausa-label">La pausa · practicala ahora</span>
+      <span class="pausa-label">La pausa · practícala ahora</span>
 
       <div class="pausa-circulo-wrap" id="pausaWrap" onclick="iniciarPausa()">
         <svg class="pausa-circulo-svg" viewBox="0 0 100 100">
@@ -840,7 +836,7 @@
       </div>
 
       <p class="pausa-instruccion" id="pausaInstruccion">
-        Tocá el círculo para abrir la pausa
+        Toca el círculo para abrir la pausa
       </p>
 
       <button class="pausa-boton" id="pausaBoton" onclick="iniciarPausa()">
@@ -859,7 +855,7 @@
       sobre la relación que tenemos con el detenerse.
     </p>
     <p>
-      La pausa no es un técnica de relajación. 
+      La pausa no es una técnica de relajación. 
       Es el espacio donde la elección existe. 
       Sin pausa, solo hay reacción. 
       Con pausa, hay la posibilidad — 
@@ -1013,7 +1009,7 @@
     </svg>
 
     <p>
-      En el Observador genuino no hay un yo que observa 
+      En el Observador verdadero no hay un yo que observa 
       como espectador separado del espectáculo. 
       Hay atención sin dueño. Presencia sin agenda. 
       La conciencia que no necesita definirse 
@@ -1048,11 +1044,11 @@
       en su fragmentación. No toda atención dividida es igual.
     </p>
     <p>
-      Conducir mientras escuchás música no es lo mismo 
-      que conducir mientras respondés mensajes. 
+      Conducir mientras escuchas música no es lo mismo 
+      que conducir mientras respondes mensajes. 
       Cocinar con el pensamiento puesto en una conversación 
       difícil no es lo mismo que cocinar 
-      mientras revisás el teléfono. 
+      mientras revisas el teléfono. 
       El automatismo saludable — el que libera recursos 
       para tareas más exigentes — existe y es necesario. 
       Lo que erosiona no es la atención dividida 
@@ -1064,8 +1060,8 @@
   <!-- Práctica -->
   <div class="practica seccion" id="p1">
     <p>
-      Elegí una sola acción cotidiana de hoy 
-      — tomar el mate, caminar una cuadra, lavar los platos — 
+      Elige una sola acción cotidiana de hoy 
+      — tomar el café, caminar hasta la esquina, lavar los platos — 
       y dásela completa. Sin música, sin pantalla, 
       sin conversación interna sobre otra cosa.
     </p>
@@ -1077,7 +1073,7 @@
     </p>
     <p>
       Cuando la mente se vaya — y se va a ir — 
-      notalo sin juicio y volvé. 
+      nótalo sin juicio y vuelve. 
       Esa vuelta es el gesto. 
       No importa cuántas veces se repita. 
       Cada vuelta es la práctica completa.
@@ -1098,7 +1094,7 @@
   <!-- Pregunta de cierre -->
   <div class="pregunta seccion" id="q1">
     <p class="pregunta-texto">
-      ¿Podés observar lo que sentís<br>
+      ¿Puedes observar lo que sientes<br>
       en este momento<br>
       sin ser arrastrado por ello?<br><br>
       ¿Y quién es el que nota<br>
@@ -1144,11 +1140,11 @@
   const DURACION_PAUSA = 30;
 
   const fases = [
-    { hasta: 25, texto: "Cerrá los ojos o suavizá la mirada..." },
-    { hasta: 18, texto: "Notá dónde está la tensión en el cuerpo..." },
-    { hasta: 10, texto: "Bajá la atención al vientre. Respirá..." },
-    { hasta: 3,  texto: "Quedáte aquí un momento más..." },
-    { hasta: 0,  texto: "Abrí los ojos cuando estés listo." }
+    { hasta: 25, texto: "Cierra los ojos o suaviza la mirada..." },
+    { hasta: 18, texto: "Nota dónde está la tensión en el cuerpo..." },
+    { hasta: 10, texto: "Baja la atención al vientre. Respira..." },
+    { hasta: 3,  texto: "Quédate aquí un momento más..." },
+    { hasta: 0,  texto: "Abre los ojos cuando estés listo." }
   ];
 
   function getFase(seg) {
@@ -1190,7 +1186,7 @@
         pausaActiva = false;
         num.textContent = '✓';
         seg.textContent = '';
-        instruccion.textContent = 'La pausa terminó. Notá cómo estás.';
+        instruccion.textContent = 'La pausa terminó. Nota cómo estás.';
         boton.textContent = 'repetir';
         boton.classList.remove('activo');
         boton.onclick = resetPausa;
@@ -1217,7 +1213,7 @@
 
     num.textContent = '—';
     seg.textContent = '';
-    instruccion.textContent = 'Tocá el círculo para abrir la pausa';
+    instruccion.textContent = 'Toca el círculo para abrir la pausa';
     boton.textContent = 'iniciar';
     boton.classList.remove('activo');
     boton.onclick = iniciarPausa;
