@@ -14,7 +14,7 @@ Este repositorio contiene dos experiencias complementarias:
 ### Cómo usar
 
 - **Modo libro:** abre `index.html` en cualquier navegador. Explora los ejes desplegables. Lee los aforismos en el orden que quieras.
-- **Modo oráculo:** abre `oraculo.html`. Escribe una palabra, un nombre o una sensación (no se guarda). Espera 11 segundos. Recibe una carta: tócala para ver la imagen y otra vez para leer el aforismo. Puedes repetir el ciclo las veces que necesites.
+- **Modo oráculo:** abre `oraculo.html`. Concéntrate en tu pregunta y sostenla en silencio. Espera 11 segundos. Recibe una carta: tócala para ver la imagen y otra vez para leer el aforismo. Puedes repetir el ciclo las veces que necesites.
 
 ### Tecnologías
 

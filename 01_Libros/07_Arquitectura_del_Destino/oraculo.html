@@ -34,12 +34,7 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(
 
 /* INTENTION */
 .i-lbl{font-family:'Cinzel',serif;font-size:9px;letter-spacing:6px;text-transform:uppercase;color:var(--gold-d);margin-bottom:44px;}
-.i-q{font-size:clamp(19px,2.8vw,26px);font-style:italic;font-weight:300;color:var(--text);max-width:460px;line-height:1.75;margin-bottom:18px;}
-.i-helper{font-size:13px;color:#8a8378;font-style:italic;margin-bottom:30px;font-family:'Source Sans 3',sans-serif;letter-spacing:.3px;}
-.i-inp{width:100%;max-width:460px;background:transparent;border:none;border-bottom:1px solid var(--gold-d);color:var(--text);font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;padding:14px 4px;outline:none;text-align:center;transition:border-color .3s ease;caret-color:var(--gold);margin-bottom:20px;}
-.i-inp::placeholder{color:#8a8378;font-style:italic;}
-.i-inp:focus{border-color:var(--gold);}
-.i-nt{font-size:12px;color:var(--text-d);font-style:italic;margin-bottom:48px;max-width:340px;line-height:1.8;font-family:'Source Sans 3',sans-serif;}
+.i-q{font-size:clamp(19px,2.8vw,26px);font-style:italic;font-weight:300;color:var(--text);max-width:460px;line-height:1.75;margin-bottom:52px;}
 
 /* PAUSE */
 .pw{position:relative;width:160px;height:160px;margin:0 auto 52px;}
@@ -87,7 +82,6 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(
 <style>
   /* ── Legibilidad ampliada (lectura en celular) ── */
   .e-dsc { font-size: clamp(17px,2vw,20px); }
-  .i-inp { font-size: 19px; }
   @media(max-width:600px){
   }
 </style>
@@ -112,11 +106,8 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(
 <!-- INTENTION -->
 <div class="screen" id="s-int">
   <div class="i-lbl">Umbral I · La intención</div>
-  <p class="i-q">¿Qué traes al consultar?</p>
-  <p class="i-helper">Escribe aquí abajo una palabra o frase breve</p>
-  <input class="i-inp" id="iinp" type="text" placeholder="Nombra lo que traes…" maxlength="140"/>
-  <p class="i-nt">Lo que escribes no será procesado ni guardado.<br>Es un gesto tuyo, para ti.<br>El oráculo responde a su manera.</p>
-  <button class="btn inst" onclick="toPau()">Soltar y recibir</button>
+  <p class="i-q">Concéntrate en tu pregunta y sostenla en silencio.</p>
+  <button class="btn inst" id="btn-int" onclick="toPau()">Soltar y recibir</button>
 </div>
 
 <!-- PAUSE -->
@@ -360,7 +351,7 @@ function toggleSnd(){
 let lastI=-1,retT=null;
 function show(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));document.getElementById(id).classList.add('active');}
 
-function toInt(){show('s-int');document.getElementById('snd').classList.add('vis');setTimeout(()=>document.getElementById('iinp').focus(),400);}
+function toInt(){show('s-int');document.getElementById('snd').classList.add('vis');setTimeout(()=>document.getElementById('btn-int').focus(),400);}
 
 function toPau(){
   show('s-pau');document.getElementById('dim').classList.remove('on');clearGeo();playPause();
@@ -413,14 +404,12 @@ function tocarCarta(){
 function toRet(){
   if(retT)clearTimeout(retT);
   document.getElementById('dim').classList.remove('on');clearGeo();
-  document.getElementById('iinp').value='';
   document.getElementById('rescena').classList.remove('on');
   pista('');
   document.getElementById('rret').classList.remove('on');document.getElementById('rret').disabled=true;
   setTimeout(()=>show('s-entry'),300);
 }
 
-document.getElementById('iinp').addEventListener('keydown',e=>{if(e.key==='Enter')toPau();});
 
 // ── INIT ──────────────────────────────────────────
 window.addEventListener('resize',()=>{resize();initPts();});
