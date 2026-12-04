@@ -231,7 +231,10 @@
     min-width:3.6rem;}
   .margen-fila button:hover{color:var(--blanco-humo);}
   .margen-fila button.si{color:var(--oro); background:rgba(201,168,76,.06);}
+  /* En el teléfono, los botones bajo la frase, para que la tabla no se salga de la pantalla. */
+  @media (max-width:600px){ .margen-fila{grid-template-columns:repeat(4,1fr);} .margen-fila p{grid-column:1/-1;} }
 </style>
+<script src="../../assets/lectura-movil.js" defer></script>
 </head>
 <body>
 <nav class="nav">

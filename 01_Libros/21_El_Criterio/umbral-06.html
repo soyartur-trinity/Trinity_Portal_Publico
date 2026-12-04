@@ -232,7 +232,10 @@
     text-transform:uppercase; color:var(--gris-calido); cursor:pointer; transition:all .3s ease; flex:1;}
   .frase-item button:hover{color:var(--blanco-humo); border-color:var(--oro-polvo);}
   .frase-item button.si{color:var(--oro); background:rgba(201,168,76,.06); border-color:var(--oro-tenue);}
+  /* En el teléfono, los cuatro botones en dos filas, para que la frase no se salga de la pantalla. */
+  @media (max-width:600px){ .dos-frases{grid-template-columns:minmax(0,1fr);} .frase-item .botones{flex-wrap:wrap;} .frase-item button{flex:1 1 40%;} }
 </style>
+<script src="../../assets/lectura-movil.js" defer></script>
 </head>
 <body>
 <nav class="nav">
