@@ -35,8 +35,15 @@
                  AUDIO: 1, IMG: 1, BR: 1, HR: 1, LINK: 1, META: 1, TITLE: 1, HEAD: 1 };
   var SVG = 'http://www.w3.org/2000/svg';
 
+  // Un elemento con data-lm-fijo (las cartas del oráculo, por ejemplo) conserva su medida: su
+  // composición está calculada para su tamaño.
   function reunir(raiz, lista) {
     if (raiz.nodeType !== 1 || SALTAR[raiz.tagName] || raiz.namespaceURI === SVG) return;
+    if (raiz.hasAttribute('data-lm-fijo')) {
+      raiz.style.setProperty('--lm-a', 'none');
+      raiz.setAttribute('data-lm', '');
+      return;
+    }
     lista.push(raiz);
     for (var c = raiz.firstElementChild; c; c = c.nextElementSibling) reunir(c, lista);
   }

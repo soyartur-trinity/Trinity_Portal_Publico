@@ -8,12 +8,13 @@ Este repositorio contiene dos experiencias complementarias:
 
 1. **El libro (`index.html`)** : 100 aforismos en 13 ejes. Puede leerse de forma lineal o por ejes. Cada aforismo habla por sí mismo.
 
-2. **El oráculo (`oraculo.html`)** : una experiencia interactiva de 3 umbrales (intención, pausa, revelación). Cada consulta devuelve un aforismo al azar con la geometría animada de su eje y un sonido contemplativo. El campo escucha, pero no guarda nada.
+2. **El oráculo (`oraculo.html`)** : una experiencia interactiva de 3 umbrales (intención, pausa, revelación). Cada consulta termina en una carta: primero el dorso, al tocarla la imagen y, al final, el aforismo. Con la geometría animada de su eje y un sonido contemplativo. El campo escucha, pero no guarda nada.
+3. **El mazo (`mazo.html`)** : las cien cartas, por eje. Cada eje tiene su geometría y cada carta es una variación única de ella, nacida de su aforismo (`cartas.js`). Los aforismos están en `aforismos.js`.
 
 ### Cómo usar
 
 - **Modo libro:** abre `index.html` en cualquier navegador. Explora los ejes desplegables. Lee los aforismos en el orden que quieras.
-- **Modo oráculo:** abre `oraculo.html`. Escribe una palabra, un nombre o una sensación (no se guarda). Espera 11 segundos. Recibe un aforismo. Puedes repetir el ciclo las veces que necesites.
+- **Modo oráculo:** abre `oraculo.html`. Escribe una palabra, un nombre o una sensación (no se guarda). Espera 11 segundos. Recibe una carta: tócala para ver la imagen y otra vez para leer el aforismo. Puedes repetir el ciclo las veces que necesites.
 
 ### Tecnologías
 

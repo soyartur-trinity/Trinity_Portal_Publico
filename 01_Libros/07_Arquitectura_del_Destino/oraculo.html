@@ -51,15 +51,24 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(
 .pt{font-style:italic;font-size:15px;color:var(--text-d);letter-spacing:1px;animation:pulse2 3.5s ease-in-out infinite;}
 
 /* REVELATION */
-#s-rev{overflow-y:auto;justify-content:flex-start;padding-top:80px;padding-bottom:80px;}
-.r-sec{font-family:'Cinzel',serif;font-size:9px;letter-spacing:5px;color:var(--gold-d);text-transform:uppercase;margin-bottom:52px;opacity:0;transition:opacity 1s ease .4s;}
-.r-sec.on{opacity:1;}
-.r-txt{font-size:clamp(18px,2.6vw,24px);font-style:italic;font-weight:300;line-height:1.85;color:var(--text);max-width:580px;margin:0 auto 56px;opacity:0;transform:translateY(14px);transition:opacity 1.4s ease .7s,transform 1.4s ease .7s;}
-.r-txt.on{opacity:1;transform:translateY(0);}
-.r-hr{width:36px;height:1px;background:var(--gold-d);margin:0 auto 44px;opacity:0;transition:opacity 1s ease 1.9s;}
-.r-hr.on{opacity:1;}
-.r-q{font-size:clamp(13px,1.7vw,15px);color:var(--text-d);font-style:italic;max-width:400px;margin:0 auto 60px;line-height:1.85;opacity:0;transition:opacity 1.2s ease 2.4s;}
-.r-q.on{opacity:1;}
+#s-rev{overflow-y:auto;justify-content:center;padding-top:48px;padding-bottom:48px;}
+/* LA CARTA */
+.escena{perspective:1600px;opacity:0;transform:translateY(18px);transition:opacity 1.4s ease .2s,transform 1.4s ease .2s;}
+.escena.on{opacity:1;transform:none;}
+.carta{position:relative;display:block;width:min(78vw,330px,calc((100vh - 190px) * 7 / 12));aspect-ratio:7/12;margin:0 auto;padding:0;border:none;background:none;cursor:pointer;transform-style:preserve-3d;transition:transform 1.2s cubic-bezier(.3,.7,.2,1);font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;color:var(--text);-webkit-tap-highlight-color:transparent;}
+.carta.vuelta{transform:rotateY(180deg);}
+.carta:focus-visible{outline:1px solid var(--gold-d);outline-offset:6px;}
+.cara{position:absolute;inset:0;border-radius:12px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:0 26px 70px rgba(0,0,0,.7),0 0 0 1px rgba(201,169,110,.08);}
+.cara svg{display:block;width:100%;height:100%;}
+.frente{transform:rotateY(180deg);}
+.c-img{position:absolute;inset:0;transition:opacity 1.1s ease,transform 1.3s ease;}
+.palabra .c-img{opacity:.62;}
+.c-velo{position:absolute;inset:3.6% 6%;background:linear-gradient(180deg,rgba(7,7,13,0) 28%,rgba(7,7,13,.8) 47%,rgba(7,7,13,.8) 84%,rgba(7,7,13,.3) 100%);opacity:0;transition:opacity 1.2s ease;}
+.palabra .c-velo{opacity:1;}
+.c-txt{position:absolute;left:11%;right:11%;top:52%;margin:0;font-style:italic;font-weight:500;font-size:clamp(16px,calc(min(78vw,330px) * .06),20px);line-height:1.45;color:#ece5d8;text-align:center;opacity:0;transform:translateY(10px);transition:opacity 1.4s ease .35s,transform 1.4s ease .35s;}
+.palabra .c-txt{opacity:1;transform:none;}
+.r-pista{font-style:italic;font-size:15px;color:var(--gold-d);margin:26px auto 0;min-height:22px;text-align:center;opacity:0;transition:opacity .8s ease;}
+.r-pista.on{opacity:1;}
 .r-ret{font-family:'Cinzel',serif;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--text-d);background:transparent;border:none;cursor:pointer;padding:10px 20px;opacity:0;pointer-events:none;}
 .r-ret.on{opacity:1;pointer-events:all;transition:opacity 1s ease,color .3s ease;}
 .r-ret:hover{color:var(--gold);}
@@ -73,18 +82,13 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(
 @keyframes fadeUp{from{opacity:0;transform:translateY(10px);}to{opacity:1;transform:translateY(0);}}
 @keyframes spin{from{transform:rotate(0deg);}to{transform:rotate(360deg);}}
 @keyframes pulse2{0%,100%{opacity:.3;}50%{opacity:.85;}}
-@media(max-width:600px){.pw{width:130px;height:130px;}#s-rev{padding-top:60px;}}
+@media(max-width:600px){.pw{width:130px;height:130px;}#s-rev{padding-top:36px;padding-bottom:36px;}}
 </style>
 <style>
   /* ── Legibilidad ampliada (lectura en celular) ── */
-  .r-txt { font-size: clamp(20px,2.8vw,26px); line-height:1.62; }
-  .r-q   { font-size: clamp(15px,1.9vw,17px); }
   .e-dsc { font-size: clamp(17px,2vw,20px); }
   .i-inp { font-size: 19px; }
-  .r-sec { font-size: 10px; }
   @media(max-width:600px){
-    .r-txt { font-size:21px; }
-    .r-q   { font-size:16px; }
   }
 </style>
 <script src="../../assets/lectura-movil.js" defer></script>
@@ -123,116 +127,25 @@ html,body{width:100%;height:100%;overflow:hidden;background:var(--bg);color:var(
 
 <!-- REVELATION -->
 <div class="screen" id="s-rev">
-  <div class="r-sec" id="rsec"></div>
-  <p class="r-txt" id="rtxt"></p>
-  <div class="r-hr" id="rhr"></div>
+  <div class="escena" id="rescena" data-lm-fijo>
+    <button type="button" class="carta" id="rcarta" onclick="tocarCarta()" aria-label="Dar vuelta la carta">
+      <div class="cara" id="rdorso"></div>
+      <div class="cara frente" id="rfrente">
+        <div class="c-img" id="rimg"></div>
+        <div class="c-velo"></div>
+        <p class="c-txt" id="rtxt"></p>
+      </div>
+    </button>
+  </div>
+  <p class="r-pista" id="rpista"></p>
   <button class="r-ret" id="rret" onclick="toRet()" title="Volver al inicio">◈</button>
 </div>
 
+<script src="aforismos.js"></script>
+<script src="cartas.js"></script>
 <script>
 // ── CORPUS 100 aforismos ──────────────────────────
-const C=[
-  {s:"El viaje",t:"El ego no viaja de una vida a otra: es el vehículo de una sola travesía. Lo que cuenta es qué tan despierto ibas al volante."},
-  {s:"El viaje",t:"El viaje no se arruina porque te pierdas. El viaje se arruina cuando crees que perderse no era parte del mapa."},
-  {s:"El viaje",t:"Hay quien recuerda cada desvío y no aprende nada. La maestra no es la memoria: es la atención."},
-  {s:"El viaje",t:"Una brújula interna no te dice adónde ir: te avisa cuándo te alejas de lo que eres. La dirección la eliges tú. La señal, no."},
-  {s:"El viaje",t:"El destino es la dirección en que apuntas. Como el horizonte, se aleja cuando avanzas: por eso siempre hay un paso siguiente."},
-  {s:"El viaje",t:"No vuelves al punto de partida: vuelves distinto. El círculo es una espiral vista desde arriba."},
-  {s:"El viaje",t:"Todo lo que viviste convergió en este momento. No porque debía ser así: lo fuiste construyendo sin saberlo del todo."},
-  {s:"El viaje",t:"Lo que elegiste no ser te define tanto como lo que elegiste ser."},
-  {s:"El dolor",t:"El sufrimiento no es una falla: es información que todavía no sabes leer."},
-  {s:"El dolor",t:"Ante el dolor sin medida, la pregunta no es por qué sino cómo: cómo seguir ofreciendo un plato de lentejas, un abrazo, una palabra cierta."},
-  {s:"El dolor",t:"El amor no resuelve el dolor. Hace que no sea solitario."},
-  {s:"El dolor",t:"El amor no produce unión. Revela una unión que ya estaba ahí, antes de que el miedo la cubriera."},
-  {s:"El dolor",t:"Aguantar es resistir hasta que algo ceda. Sostener es permanecer sin perder la forma."},
-  {s:"El dolor",t:"El dolor cede no cuando desaparece, sino cuando aparece algo más amplio que lo contiene."},
-  {s:"El dolor",t:"El faro no apaga la tormenta. Te permite seguir navegando sin estrellarte."},
-  {s:"El observador",t:"El narrador no estorba. Se extravía cuando olvida que está contando una historia y se cree el único que escucha."},
-  {s:"El observador",t:"El observador no silencia al narrador. Lo acompaña como un padre que mira jugar a su hijo sin creerse el juego."},
-  {s:"El observador",t:"El observador no es un lugar al que llegas. Es un gesto que repites."},
-  {s:"El observador",t:"Puedes observar tus pensamientos, y observar al que los observa. En algún punto, lo que mira ya no tiene nombre. Ahí empieza algo diferente."},
-  {s:"El observador",t:"Puedes estar triste y saber que lo estás. En esa distancia ocurre la transformación."},
-  {s:"El observador",t:"El ojo no puede verse viendo. Ese punto ciego no es una falla: es lo que hace posible la perspectiva."},
-  {s:"El observador",t:"Cuanto más intentas atrapar quién eres, más se te escapa: el que atrapa y el atrapado son el mismo."},
-  {s:"El parlamento interior",t:"No todas las voces interiores mienten, pero ninguna dice toda la verdad."},
-  {s:"El parlamento interior",t:"La voz más difícil de reconocer no es la que grita: es la que suena razonable y nunca llega tarde."},
-  {s:"El parlamento interior",t:"Lo que se silencia vuelve. Lo que se escucha, transforma."},
-  {s:"El parlamento interior",t:"Cuando dejas de responderle a la voz y empiezas a preguntarle, el giro es pequeño. Sus consecuencias, no."},
-  {s:"El parlamento interior",t:"El ruido de la mente anuncia que algo espera ser escuchado. El error es confundirlo con la respuesta."},
-  {s:"El parlamento interior",t:"No eres una sola persona que cambia con el tiempo. Eres varias que conviven, negocian y a veces no se hablan."},
-  {s:"El parlamento interior",t:"La identidad es el acuerdo provisional al que llegaron tus voces interiores. Cada crisis es una renegociación."},
-  {s:"El parlamento interior",t:"La coherencia no significa nunca contradecirse. Significa que cuando te contradices, lo sabes. Y eso ya es distinto."},
-  {s:"El parlamento interior",t:"La parte de ti que más te avergüenza es la que más necesita ser entendida. No justificada ni eliminada: entendida."},
-  {s:"El parlamento interior",t:"Cuando dos partes tuyas chocan, la salida no está en cuál tiene razón, sino en lo que a cada una le falta."},
-  {s:"El parlamento interior",t:"No necesitas resolver tus contradicciones para vivir bien. Basta con habitarlas sin que te paralicen."},
-  {s:"La mirada que transforma",t:"La fluidez no se fuerza. Se invita estando ahí, entero, sin pedirle al momento más de lo que ya ocurre."},
-  {s:"La mirada que transforma",t:"Presencia no es comodidad: es no escapar. Hay quien está en todas partes menos donde está."},
-  {s:"La mirada que transforma",t:"Quien ve en el otro un error a corregir y quien ve una inteligencia que aún no encontró su forma no piensan distinto: miran distinto."},
-  {s:"La mirada que transforma",t:"La reacción automática elige por ti. La pausa te devuelve la elección."},
-  {s:"La mirada que transforma",t:"Eres un campo de posibilidades que colapsa en una respuesta. La cuestión es si lo decide el miedo o la conciencia."},
-  {s:"La mirada que transforma",t:"El carácter es, en parte, un colapso repetido tantas veces que ya nadie lo cuestiona. Cambiarlo no pide fuerza de voluntad: pide ensanchar el instante previo."},
-  {s:"La mirada que transforma",t:"El escéptico descarta. El que discierne sostiene la pregunta hasta ver qué hay en ella."},
-  {s:"La mirada que transforma",t:"La fascinación sin discernimiento es credulidad. El discernimiento sin apertura es defensa. Entre ambos hay un paso estrecho: ahí se piensa de verdad."},
-  {s:"La mirada que transforma",t:"Hay instantes en que no prestas atención: eres atención. Son los que se recuerdan."},
-  {s:"La mirada que transforma",t:"Atender no es una técnica: es darle a algo, o a alguien, el privilegio de ser lo único que existe por un momento."},
-  {s:"El vacío fértil",t:"No recibes mejor cuando te esfuerzas más. Recibes mejor cuando dejas de interponerte entre la pregunta y la respuesta."},
-  {s:"El vacío fértil",t:"La obra que no puede ensuciarse no está terminada: está en exhibición."},
-  {s:"El vacío fértil",t:"Hay un vacío que duele porque algo falta y otro que sostiene porque algo espera."},
-  {s:"El vacío fértil",t:"No saber es el umbral de una comprensión que todavía no tiene forma."},
-  {s:"El vacío fértil",t:"Algunas cosas no se construyen: aparecen cuando dejas de construir."},
-  {s:"El vacío fértil",t:"Lo que termina no siempre muere. A veces solo se vacía para poder recibir algo que no cabría si estuviera lleno."},
-  {s:"El vacío fértil",t:"El miedo al vacío es miedo a una versión tuya que todavía no conoces. Y ese desconocido suele ser más capaz de lo que imaginas."},
-  {s:"El vacío fértil",t:"Crear desde el saber es reproducir. Crear desde el no saber es descubrir."},
-  {s:"El tiempo como profundidad",t:"El presente no es un punto entre el pasado y el futuro. Es la única dimensión que tiene profundidad. Todo lo demás es proyección."},
-  {s:"El tiempo como profundidad",t:"Lo que dolió no vive en el pasado: vive en el presente, con la forma del pasado."},
-  {s:"El tiempo como profundidad",t:"La prisa es la convicción de que el tiempo se agota. La presencia es el descubrimiento de que el tiempo se profundiza."},
-  {s:"El tiempo como profundidad",t:"Hay quien vive en el pasado y lo llama memoria, y quien vive en el futuro y lo llama planificación. Quien vive ahora es difícil de encontrar y fácil de reconocer."},
-  {s:"El tiempo como profundidad",t:"No llegas tarde a tu vida. Llegas exactamente cuando dejas de medir el tiempo y empiezas a habitarlo."},
-  {s:"El tiempo como profundidad",t:"El pasado no está fijo. Los hechos permanecen; su significado se transforma cada vez que cambias tu relación con ellos."},
-  {s:"Las pequeñas muertes",t:"Quien niega la muerte tampoco vive del todo. Lo que no se nombra no se honra, y lo que no se honra gobierna desde abajo."},
-  {s:"Las pequeñas muertes",t:"Cada despedida es una pequeña muerte: una conversación que termina, un libro cerrado, una estación que se va."},
-  {s:"Las pequeñas muertes",t:"Morir bien es no dejar asuntos pendientes. No en la agenda: en el corazón."},
-  {s:"Las pequeñas muertes",t:"Lo más difícil no es la propia muerte: es acompañar la de otro sin apresurarla ni detenerla."},
-  {s:"Las pequeñas muertes",t:"Se aprende a soltar en lo pequeño —una opinión, un plan, un momento— para poder soltar en lo grande."},
-  {s:"Las pequeñas muertes",t:"La impermanencia no enseña desesperanza: enseña la urgencia de lo que importa."},
-  {s:"Las pequeñas muertes",t:"Hay una forma de soltar que no es rendirse: reconocer que lo que sostenías ya no necesita tu fuerza."},
-  {s:"El olvido necesario",t:"No encuentras lo que buscas. Encuentras el gesto de tu propia búsqueda."},
-  {s:"El olvido necesario",t:"No todas las preguntas piden respuesta. Algunas piden que las sostengas el tiempo suficiente para que te transformen."},
-  {s:"El olvido necesario",t:"Hay una nostalgia hacia adelante: por algo que todavía no llegó y que ya conoces sin saber cómo."},
-  {s:"El olvido necesario",t:"El olvido no siempre es pérdida: a veces es lo que permite descubrir en vez de recordar."},
-  {s:"El olvido necesario",t:"La búsqueda de sentido no termina cuando encuentras una respuesta. Termina cuando te das cuenta de que la pregunta misma era el camino."},
-  {s:"El olvido necesario",t:"En el amor, en el dolor extremo, en la belleza inesperada, el velo se adelgaza. No aprendes algo nuevo: recuerdas algo antiguo."},
-  {s:"El encuentro",t:"La soledad no es ausencia de compañía. Es ausencia de resonancia."},
-  {s:"El encuentro",t:"Hay silencios que aíslan y silencios que unen. Lo que los distingue es si estás presente dentro de ellos."},
-  {s:"El encuentro",t:"Cuando dos se escuchan de verdad, aparece algo que ninguno traía: un tercero que solo existe en el entre."},
-  {s:"El encuentro",t:"Hay conversaciones que terminan dejando más preguntas que respuestas. Las que lo cierran todo suelen resolver solo la superficie."},
-  {s:"El encuentro",t:"Escuchar no es esperar que el otro termine. Es dejar que lo que dice te cambie algo."},
-  {s:"El encuentro",t:"Todo encuentro que te cambia es improbable: hicieron falta incontables desvíos y azares para que ocurriera. Merece ser honrado."},
-  {s:"El borde del lenguaje",t:"Hay experiencias que llegan antes que las palabras, y palabras que llegan después y las reducen."},
-  {s:"El borde del lenguaje",t:"El lenguaje no solo describe la realidad: la selecciona. Lo que no tiene nombre no tiene dónde quedarse."},
-  {s:"El borde del lenguaje",t:"Nombrar bien es un acto de cuidado. Nombrar con la palabra más cómoda es una forma de abandono."},
-  {s:"El borde del lenguaje",t:"Hay sabidurías que no caben en un argumento, porque el argumento es lineal y la experiencia no. Por eso existe la poesía."},
-  {s:"El borde del lenguaje",t:"Algunas verdades no pueden decirse directamente sin volverse mentira en el trayecto. Solo pueden señalarse. Y quien señala sabe que el dedo no es la luna."},
-  {s:"El borde del lenguaje",t:"El silencio que sigue a una comprensión profunda no está vacío: es lo que ya no necesita decirse."},
-  {s:"El borde del lenguaje",t:"Lo que no puede decirse a veces es lo más real de todo. El lenguaje llega hasta su orilla y se detiene, como el mar frente a la costa."},
-  {s:"El borde del lenguaje",t:"Las voces interiores se rinden ante el silencio sagrado de la Presencia."},
-  {s:"El umbral irreversible",t:"Hay una versión tuya que ya tomó la decisión que todavía estás postergando. No está en el futuro. Está esperando que le des permiso."},
-  {s:"El umbral irreversible",t:"Pensar lo mismo que hace diez años no siempre es coherencia. A veces es haber dejado de exponerte a lo que te haría cambiar."},
-  {s:"El umbral irreversible",t:"Algunos cambios no se anuncian: los notas cuando intentas volver adonde estabas y ya no puedes. Es la señal de que fueron reales."},
-  {s:"El umbral irreversible",t:"La transformación no siempre es dramática. A veces es solo un silencio que dura lo suficiente."},
-  {s:"El umbral irreversible",t:"Hay decisiones que tomamos dos veces: una vez con la mente, y otra —mucho después— con el cuerpo entero. La segunda es la que cuenta."},
-  {s:"El umbral irreversible",t:"El patrón que se repite no es tu destino: es una pregunta que vuelve con otras formas hasta que la respondes. No te persigue. Te espera."},
-  {s:"El umbral irreversible",t:"Hay cosas que son puentes: no se habitan, se cruzan."},
-  {s:"Lo que permanece",t:"Cuerpo, mente y espíritu son instrumentos de una misma orquesta. A veces uno desafina, y la música sigue."},
-  {s:"Lo que permanece",t:"Despertar no es llegar a una paz permanente. Es perder la capacidad de tomarte del todo en serio: el drama es real, y también es una obra."},
-  {s:"Lo que permanece",t:"La maestría es la soltura que llega cuando ya no necesitas pensar para hacer bien las cosas. Por eso el maestro se parece al principiante."},
-  {s:"Lo que permanece",t:"La vida podría ser un juego que olvida que lo es para poder jugarse en serio. Sin ese olvido no habría apuesta, ni pérdida, ni hallazgo."},
-  {s:"Lo que permanece",t:"La ligereza no es frivolidad: es confianza."},
-  {s:"Lo que permanece",t:"Después de todo el trabajo, lo que queda no es un logro: es una manera de estar. Más liviana, menos defensiva, capaz de dejarse tocar sin ser arrastrada."},
-  {s:"Lo que permanece",t:"No hay un final del camino donde todo quede resuelto. Hay momentos de claridad cada vez más frecuentes, más hondos. Y eso es mucho."},
-  {s:"Lo que permanece",t:"Lo que eres en lo más profundo no puede ser dañado por lo que te ocurre. Pero tampoco puede ser demostrado —solo vivido. Esa es su única debilidad y su única fortaleza."},
-  {s:"Lo que permanece",t:"El viaje continúa. No sabemos cómo. No sabemos dónde. Pero el asombro no caduca."}
-];
+const C=window.AFORISMOS;
 // ── GEOMETRÍAS POR SECCIÓN ─────────────────────────
 const GM={
   "El viaje":"spiral","El dolor":"pulse",
@@ -455,29 +368,55 @@ function toPau(){
   setTimeout(()=>toRev(C[idx]),11000);
 }
 
+// La revelación es una carta: primero el dorso, luego la imagen y, al final, el aforismo.
+let etapa=0,pistaT=null;
+function pista(t,espera){
+  const p=document.getElementById('rpista');
+  if(pistaT)clearTimeout(pistaT);
+  p.classList.remove('on');
+  pistaT=setTimeout(()=>{p.textContent=t;if(t)p.classList.add('on');},espera||0);
+}
 function toRev(af){
   stopPause();
-  document.getElementById('rsec').textContent=af.s;
+  const n=C.indexOf(af)+1;
+  document.getElementById('rdorso').innerHTML=Cartas.dorso();
+  document.getElementById('rimg').innerHTML=Cartas.cara({n:n,s:af.s,t:af.t});
   document.getElementById('rtxt').textContent=af.t;
-  ['rsec','rtxt','rhr','rret'].forEach(id=>document.getElementById(id).classList.remove('on'));
-  document.getElementById('rret').disabled=true;
+  etapa=0;
+  const carta=document.getElementById('rcarta');
+  carta.classList.remove('vuelta');carta.setAttribute('aria-label','Dar vuelta la carta');
+  document.getElementById('rfrente').classList.remove('palabra');
+  document.getElementById('rret').classList.remove('on');document.getElementById('rret').disabled=true;
   show('s-rev');document.getElementById('s-rev').scrollTop=0;
   document.getElementById('dim').classList.add('on');
   setGeo(af.s);
-  setTimeout(()=>playChord(),800);
-  requestAnimationFrame(()=>{
-    setTimeout(()=>['rsec','rtxt','rhr'].forEach(id=>document.getElementById(id).classList.add('on')),80);
+  requestAnimationFrame(()=>setTimeout(()=>document.getElementById('rescena').classList.add('on'),80));
+  pista('Toca la carta',2200);
+  if(retT)clearTimeout(retT);
+}
+function tocarCarta(){
+  const carta=document.getElementById('rcarta'),frente=document.getElementById('rfrente');
+  if(etapa===0){
+    etapa=1;carta.classList.add('vuelta');carta.setAttribute('aria-label','Leer el aforismo');
+    playChord();
+    pista('Cuando quieras, tócala para leer',2600);
+  }else if(etapa===1){
+    etapa=2;frente.classList.add('palabra');carta.setAttribute('aria-label','Volver a la imagen');
+    pista('');
     if(retT)clearTimeout(retT);
-    retT=setTimeout(()=>{const b=document.getElementById('rret');b.classList.add('on');b.disabled=false;},35000);
-  });
+    retT=setTimeout(()=>{const b=document.getElementById('rret');b.classList.add('on');b.disabled=false;},6000);
+  }else{
+    etapa=1;frente.classList.remove('palabra');carta.setAttribute('aria-label','Leer el aforismo');
+  }
 }
 
 function toRet(){
   if(retT)clearTimeout(retT);
   document.getElementById('dim').classList.remove('on');clearGeo();
   document.getElementById('iinp').value='';
-  ['rsec','rtxt','rhr','rret'].forEach(id=>document.getElementById(id).classList.remove('on'));
-  document.getElementById('rret').disabled=true;
+  document.getElementById('rescena').classList.remove('on');
+  pista('');
+  document.getElementById('rret').classList.remove('on');document.getElementById('rret').disabled=true;
   setTimeout(()=>show('s-entry'),300);
 }
 
