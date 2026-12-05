@@ -136,14 +136,14 @@
   <p class="primera bloque">Si el trabajo no es agregar, entonces ¿qué se hace?<br>Casi nada. Y ese casi nada es todo.</p>
 
   <div class="bloque">
-    <p>Hay un gesto. Uno solo, pequeño, que produce la altura de la que venimos hablando. No es una técnica ni un ejercicio que haya que aprender de memoria. Es algo que ya hacés por momentos, sin saber que lo hacés.</p>
-    <p>Empecemos por lo que pasa cuando <strong>no</strong> lo hacés. Adentro de un círculo no hay perspectiva. Solo está el próximo tramo de la curva — y la curva, vista desde adentro, se cree recta. La rumiación no sabe que gira; le parece que avanza. Mientras estás dentro, no podés ver la forma de lo que te tiene. Solo el pedacito que viene.</p>
+    <p>Hay un gesto. Uno solo, pequeño, que produce la altura de la que venimos hablando. No es una técnica ni un ejercicio que haya que aprender de memoria. Es algo que ya haces por momentos, sin saber que lo haces.</p>
+    <p>Empecemos por lo que pasa cuando <strong>no</strong> lo haces. Adentro de un círculo no hay perspectiva. Solo está el próximo tramo de la curva — y la curva, vista desde adentro, se cree recta. La rumiación no sabe que gira; le parece que avanza. Mientras estás dentro, no puedes ver la forma de lo que te tiene. Solo el pedacito que viene.</p>
   </div>
 
   <!-- ════ geometría: subir a ver ════ -->
   <div class="geo" id="geo">
-    <span class="geo-label">Estás adentro · subí a ver</span>
-    <p class="geo-instruccion">Movés la altura de la mirada. Mirás qué cambia.</p>
+    <span class="geo-label">Estás adentro · sube a ver</span>
+    <p class="geo-instruccion">Mueves la altura de la mirada. Miras qué cambia.</p>
 
     <canvas class="geo-lienzo" id="lienzo" height="380"></canvas>
 
@@ -159,15 +159,15 @@
   </div>
 
   <div class="bloque">
-    <p>Lo viste: desde adentro, no hay forma — solo un tramo que parece recto. Subís tres centímetros y aparece el círculo entero. Y en el instante en que lo ves como círculo, pasa algo casi físico: para ver la totalidad de algo hay que estar, por un momento, fuera de ello.</p>
+    <p>Lo viste: desde adentro, no hay forma — solo un tramo que parece recto. Subes tres centímetros y aparece el círculo entero. Y en el instante en que lo ves como círculo, pasa algo casi físico: para ver la totalidad de algo hay que estar, por un momento, fuera de ello.</p>
   </div>
 
   <div class="aforismo">
-    <p>En el instante en que ves<br>el círculo entero,<br>ya no sos el círculo.</p>
+    <p>En el instante en que ves<br>el círculo entero,<br>ya no eres el círculo.</p>
   </div>
 
   <div class="bloque">
-    <p>Pero hay que afinar algo, porque se parece a una trampa. Subir a ver no es elevarse <strong>por encima</strong> del dolor para no sentirlo. Eso es otra cosa — disociación: subir tan alto que la herida se vuelve un punto lejano que ya no toca. La panorámica sube y <strong>no suelta</strong>: seguís viendo la herida, la seguís sintiendo, pero ahora la ves entera, con sus bordes, su forma, su lugar en un terreno más grande. Una huye del plano. La otra lo abarca. Lo viste también en el control: si te quedás demasiado arriba, lo ves todo y ya no lo tocás.</p>
+    <p>Pero hay que afinar algo, porque se parece a una trampa. Subir a ver no es elevarse <strong>por encima</strong> del dolor para no sentirlo. Eso es otra cosa — disociación: subir tan alto que la herida se vuelve un punto lejano que ya no toca. La panorámica sube y <strong>no suelta</strong>: sigues viendo la herida, la sigues sintiendo, pero ahora la ves entera, con sus bordes, su forma, su lugar en un terreno más grande. Una huye del plano. La otra lo abarca. Lo viste también en el control: si te quedas demasiado arriba, lo ves todo y ya no lo tocas.</p>
   </div>
 
   <div class="sep">⟐ &nbsp; ⟐ &nbsp; ⟐</div>
@@ -178,7 +178,7 @@
 
   <div class="aforismo">
     <p>No te quedes arriba.<br>
-    Subí a ver. Bajá a vivir.<br>
+    Sube a ver. Baja a vivir.<br>
     Esa vuelta —subir, ver, bajar—<br>es una vuelta de espiral.</p>
   </div>
 
@@ -257,7 +257,7 @@
       x.strokeStyle=col(s>0.72?0.45:0.9); x.lineWidth=1.8; x.stroke();
       if(pano) x.restore();
 
-      // "estás acá": punto que recorre el círculo
+      // "estás aquí": punto que recorre el círculo
       const sx=cx+Rr*Math.cos(t), sy=cy+Rr*Math.sin(t)*Math.sin(e);
       x.beginPath(); x.arc(sx,sy,5,0,7); x.fillStyle=col(s>0.72?0.5:0.95); x.fill();
       if(pano){ x.beginPath(); x.arc(sx,sy,10,0,7); x.strokeStyle='rgba(201,168,76,0.35)'; x.lineWidth=1; x.stroke(); }
@@ -271,9 +271,9 @@
       if(s<0.30){ nombreEl.textContent='Adentro del círculo'; nombreEl.style.color='var(--gris-calido)';
         glosaEl.textContent='no ves la forma — solo el próximo tramo'; }
       else if(s<=0.72){ nombreEl.textContent='La panorámica'; nombreEl.style.color='var(--oro)';
-        glosaEl.textContent='ves el círculo entero. Y al verlo, ya no sos solo él.'; visto=true; }
+        glosaEl.textContent='ves el círculo entero. Y al verlo, ya no eres solo él.'; visto=true; }
       else { nombreEl.textContent='Demasiado arriba'; nombreEl.style.color='var(--gris-calido)';
-        glosaEl.textContent='lo ves todo y ya no lo tocás. Eso es disociación, no panorámica.'; }
+        glosaEl.textContent='lo ves todo y ya no lo tocas. Eso es disociación, no panorámica.'; }
     }
     altura.addEventListener('input',etiqueta);
     window.addEventListener('resize',resize);

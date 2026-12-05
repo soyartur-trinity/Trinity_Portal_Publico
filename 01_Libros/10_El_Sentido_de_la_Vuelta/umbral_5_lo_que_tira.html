@@ -135,11 +135,11 @@
 
 <main class="wrap cuerpo">
 
-  <p class="primera bloque">Hay una razón por la que volvés siempre al mismo punto.<br>No es debilidad. Algo tira.</p>
+  <p class="primera bloque">Hay una razón por la que vuelves siempre al mismo punto.<br>No es debilidad. Algo tira.</p>
 
   <div class="bloque">
-    <p>Un hecho del pasado puede volverse un <strong>atractor</strong>: una dirección hacia la que tu atención gravita sola, sin que la llames. El duelo, la humillación, la conversación que quedó sin terminar, el miedo que ya tiene tu nombre. No elegís volver ahí. Te tira. Y cuanto más labrado está el surco, menos hace falta empujar: la vuelta se da sola.</p>
-    <p>Para hacer algo con eso, primero hay que separar dos cosas que vienen pegadas y que casi siempre confundimos. Pensá en un termotanque eléctrico. Hay <strong>agua caliente</strong> —la carga acumulada, lo que ese hecho dejó adentro tuyo— y hay <strong>suministro eléctrico</strong> —lo que la sigue recalentando en el presente—. No son lo mismo. Y se actúa sobre cosas distintas.</p>
+    <p>Un hecho del pasado puede volverse un <strong>atractor</strong>: una dirección hacia la que tu atención gravita sola, sin que la llames. El duelo, la humillación, la conversación que quedó sin terminar, el miedo que ya tiene tu nombre. No eliges volver ahí. Te tira. Y cuanto más labrado está el surco, menos hace falta empujar: la vuelta se da sola.</p>
+    <p>Para hacer algo con eso, primero hay que separar dos cosas que vienen pegadas y que casi siempre confundimos. Piensa en un termotanque eléctrico. Hay <strong>agua caliente</strong> —la carga acumulada, lo que ese hecho dejó adentro tuyo— y hay <strong>suministro eléctrico</strong> —lo que la sigue recalentando en el presente—. No son lo mismo. Y se actúa sobre cosas distintas.</p>
   </div>
 
   <div class="aforismo">
@@ -148,13 +148,13 @@
   </div>
 
   <div class="bloque">
-    <p>Acá aparece la pregunta que todo paciente hace, tarde o temprano: <strong>"¿cómo hago para no pensar en tal cosa?"</strong>. Y la pregunta no tiene respuesta, porque está mal hecha: no se puede no-pensar por decisión. Probá no pensar en un oso blanco. Cada vez que intentás <em>no</em> pensar algo, dirigís la atención justo ahí — y la atención es el suministro. Estás pisando el interruptor mientras intentás apagarlo. Pelear con el atractor de frente es darle corriente.</p>
+    <p>Aquí aparece la pregunta que todos nos hacemos, tarde o temprano: <strong>"¿cómo hago para no pensar en tal cosa?"</strong>. Y la pregunta no tiene respuesta, porque está mal hecha: no se puede no-pensar por decisión. Prueba no pensar en un oso blanco. Cada vez que intentas <em>no</em> pensar algo, diriges la atención justo ahí — y la atención es el suministro. Estás pisando el interruptor mientras intentas apagarlo. Pelear con el atractor de frente es darle corriente.</p>
   </div>
 
   <!-- ════ geometría: pelear vs cortar el suministro ════ -->
   <div class="geo" id="geo">
-    <span class="geo-label">Lo que tira · probá las dos respuestas</span>
-    <p class="geo-instruccion">El punto sos vos. El foco, lo que te atrae.</p>
+    <span class="geo-label">Lo que tira · prueba las dos respuestas</span>
+    <p class="geo-instruccion">El punto eres tú. El foco, lo que te atrae.</p>
 
     <canvas class="geo-lienzo" id="lienzo" height="380"></canvas>
 
@@ -179,14 +179,14 @@
 
   <div class="aforismo">
     <p>No se combate. Se compite.<br>
-    A la vela no la apagás soplándola.<br>
-    La apagás dejando de darle aire.</p>
+    A la vela no la apagas soplándola.<br>
+    La apagas dejando de darle aire.</p>
   </div>
 
   <div class="sep">⟐ &nbsp; ⟐ &nbsp; ⟐</div>
 
   <div class="bloque">
-    <p>Pero acá hay que tener un cuidado, y es de los que separan una técnica de un daño. No todo atractor conviene desconectarlo sin más. Algunos guardan agua caliente que es <strong>información sin procesar</strong>: un duelo que todavía no fue acompañado, una herida que aún tiene algo que decir. Cortarle el suministro a eso antes de tiempo no es liberación — es evitación disfrazada de técnica.</p>
+    <p>Pero aquí hay que tener un cuidado, y es de los que separan una técnica de un daño. No todo atractor conviene desconectarlo sin más. Algunos guardan agua caliente que es <strong>información sin procesar</strong>: un duelo que todavía no fue acompañado, una herida que aún tiene algo que decir. Cortarle el suministro a eso antes de tiempo no es liberación — es evitación disfrazada de técnica.</p>
     <p>Hay una sola pregunta que lo discierne: <strong>¿este atractor todavía tiene algo que decirme, o ya solo se recicla?</strong> Lo primero pide presencia — sostenerlo, atenderlo, dejar que termine de hablar. Lo segundo, recién, pide el interruptor. El enojo que ya dio toda su información y solo se recalienta a sí mismo: ese es para cortar. El que todavía guarda un sentido: ese, primero, se escucha.</p>
   </div>
 
@@ -259,7 +259,7 @@
       x.beginPath(); x.moveTo(ax,ay); x.lineTo(px,py);
       x.strokeStyle='rgba(201,168,76,'+(0.08+S*0.32).toFixed(3)+')'; x.lineWidth=1; x.stroke();
 
-      // el punto (vos)
+      // el punto (ti)
       x.beginPath(); x.arc(px,py,5.5,0,7); x.fillStyle='rgba(232,224,208,0.95)'; x.fill();
 
       if(flash>0) flash-=0.06;
@@ -278,7 +278,7 @@
     });
     bCortar.addEventListener('click',()=>{
       setS(S-0.14); bCortar.classList.add('activo');
-      if(S>=0.12) glosa.textContent='Dejás de darle corriente. El tirón afloja.';
+      if(S>=0.12) glosa.textContent='Dejas de darle corriente. El tirón afloja.';
     });
 
     window.addEventListener('resize',resize);
