@@ -185,7 +185,7 @@
 <main class="wrap cuerpo">
 
   <div class="escena">
-    <p>Una mujer vuelve al consultorio después de mucho tiempo. Cuenta que sigue igual, que no logró sostener casi nada de lo que se había propuesto.</p>
+    <p>Una mujer vuelve después de mucho tiempo. Cuenta que sigue igual, que no logró sostener casi nada de lo que se había propuesto.</p>
     <p>Y en el medio de la charla, sin darle importancia, menciona que hace dos años que no le grita a su hija.</p>
     <p class="apagado">Lo dice al pasar, como quien informa el clima.</p>
     <p>Cuando se lo señalan, se queda callada un momento. No lo había pensado. Ella venía a contar los intentos fallidos, y de eso tenía la lista completa.</p>
@@ -203,13 +203,13 @@
 
   <div class="geo" id="geo">
     <span class="geo-label">Doce meses</span>
-    <p class="geo-instruccion">Un año cualquiera, con sus idas y vueltas. Tocá para avanzar mes a mes.</p>
+    <p class="geo-instruccion">Un año cualquiera, con sus idas y vueltas. Toca para avanzar mes a mes.</p>
     <div class="panel" style="min-height:auto;padding:1.2rem"><canvas id="lienzo" class="geo-lienzo" height="210"></canvas></div>
     <div class="geo-acciones" id="acciones">
       <button data-k="n">Mes siguiente</button>
       <button data-k="r">Desde enero</button>
     </div>
-    <div class="geo-estado"><span class="glosa" id="glosa">Mirá mes a mes. Al final vamos a mirar el año.</span></div>
+    <div class="geo-estado"><span class="glosa" id="glosa">Mira mes a mes. Al final vamos a mirar el año.</span></div>
   </div>
 
   <div class="bloque">
@@ -229,7 +229,7 @@
     <p><strong>Cuidado cuando <em>el que vuelve</em> se convierta en un personaje.</strong></p>
     <p>Pasa después de un tiempo, cuando el gesto ya funciona: uno empieza a pensarse como alguien que regresa, se lo cuenta a otros, lo incorpora a la descripción de sí mismo. Y en el momento en que eso ocurre, el juez que trabajamos en el umbral II vuelve a entrar, con mejores modales y credenciales nuevas: <em>no girar</em> pasa a ser una traición a lo que uno es.</p>
     <p>El castigo regresó disfrazado de fidelidad, y en esa versión es más difícil de detectar, porque se apoya en algo verdadero.</p>
-    <p>La salida es la que veníamos diciendo, y acá se entiende para qué servía: <strong>la identificación se hace con la dirección, nunca con el personaje.</strong> Hacia qué, no quién. El que se identifica con un rumbo puede fallar mil veces sin dejar de tenerlo. El que se identificó con la figura del que persiste queda obligado a persistir, y esa obligación cansa hasta que un día se abandona todo junto.</p>
+    <p>La salida es la que veníamos diciendo, y aquí se entiende para qué servía: <strong>la identificación se hace con la dirección, nunca con el personaje.</strong> Hacia qué, no quién. El que se identifica con un rumbo puede fallar mil veces sin dejar de tenerlo. El que se identificó con la figura del que persiste queda obligado a persistir, y esa obligación cansa hasta que un día se abandona todo junto.</p>
   </div>
 
   <div class="perla">
@@ -241,10 +241,10 @@
   </div>
 
   <div class="sendero">
-    <div class="paso"><div class="paso-nombre">Otra vez</div><p>Cada tanto &mdash;al cambiar de estación, en un cumpleaños, cuando se te ocurra&mdash; abrí el cuaderno completo y leélo <strong>de corrido, sin detenerte en ninguna entrada</strong>. No busques progreso. Fijate la dirección general.</p></div>
-    <div class="paso"><div class="paso-nombre">Cuando no salga</div><p>Si al leerlo solo ves lo que falta, cerralo y preguntáselo a alguien que te conozca hace años. Los cambios largos se ven mejor desde afuera; adentro se está demasiado cerca del papel.</p></div>
+    <div class="paso"><div class="paso-nombre">Otra vez</div><p>Cada tanto &mdash;al cambiar de estación, en un cumpleaños, cuando se te ocurra&mdash; abre el cuaderno completo y léelo <strong>de corrido, sin detenerte en ninguna entrada</strong>. No busques progreso. Fíjate la dirección general.</p></div>
+    <div class="paso"><div class="paso-nombre">Cuando no salga</div><p>Si al leerlo solo ves lo que falta, ciérralo y preguntáselo a alguien que te conozca hace años. Los cambios largos se ven mejor desde afuera; adentro se está demasiado cerca del papel.</p></div>
     <div class="paso"><div class="paso-nombre">La trampa</div><p>Convertirte en el que vuelve. En cuanto es un personaje, no girar se vuelve traición, y el juez entra de nuevo con mejores modales.</p></div>
-    <div class="paso guardar"><div class="paso-nombre">Guardar</div><p>Una vez al año, una sola línea: hacia dónde venís yendo. No quién sos. Hacia dónde.</p></div>
+    <div class="paso guardar"><div class="paso-nombre">Guardar</div><p>Una vez al año, una sola línea: hacia dónde vienes yendo. No quién eres. Hacia dónde.</p></div>
   </div>
 
   <div class="perla">
@@ -312,7 +312,7 @@
     }
     document.getElementById('acciones').addEventListener('click',function(e){
       var b=e.target.closest('button'); if(!b) return;
-      if(b.dataset.k==='r'){ n=0; glosa.textContent='Mirá mes a mes. Al final vamos a mirar el año.'; dib(); return; }
+      if(b.dataset.k==='r'){ n=0; glosa.textContent='Mira mes a mes. Al final vamos a mirar el año.'; dib(); return; }
       if(n<12) n++;
       if(n===12) glosa.innerHTML='La línea clara es el año entero. Ningún mes se parece a eso, y sin embargo está hecha de ellos.';
       else if(n>3) glosa.textContent='Desde adentro de cualquiera de estos meses, la conclusión es siempre «sigo igual».';

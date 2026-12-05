@@ -186,10 +186,10 @@
 
   <div class="escena">
     <p>Domingo a la tarde. Estás pasando revista.</p>
-    <p>Tu jefe, que nunca reconoció nada. Tu padre, que tampoco. El país, la época, la suerte. Y después de un rato, como siempre, vos: que no aprovechaste, que no supiste, que a esta altura ya deberías.</p>
+    <p>Tu jefe, que nunca reconoció nada. Tu padre, que tampoco. El país, la época, la suerte. Y después de un rato, como siempre, tú: que no aprovechaste, que no supiste, que a esta altura ya deberías.</p>
     <p class="apagado">Y de pronto, un segundo, ninguno de esos nombres sirve.</p>
     <p>Queda algo sin forma, que no acusa a nadie y no se deja nombrar.</p>
-    <p>Dura poco: enseguida volvés a agarrar alguno. Casi siempre el tuyo.</p>
+    <p>Dura poco: enseguida vuelves a agarrar alguno. Casi siempre el tuyo.</p>
   </div>
 
   <div class="perla">
@@ -204,13 +204,13 @@
 
   <div class="geo" id="geo">
     <span class="geo-label">Soltar las manijas</span>
-    <p class="geo-instruccion">Ahí están los de siempre. Soltá de a uno y fijate qué queda.</p>
+    <p class="geo-instruccion">Ahí están los de siempre. Suelta de a uno y fíjate qué queda.</p>
     <div class="panel" id="panel"></div>
     <div class="opciones" id="manijas">
       <button data-k="j" aria-pressed="false">Tu jefe</button>
       <button data-k="p" aria-pressed="false">Tu padre</button>
       <button data-k="e" aria-pressed="false">La época, la suerte</button>
-      <button data-k="v" aria-pressed="false">Vos</button>
+      <button data-k="v" aria-pressed="false">Tú</button>
     </div>
     <div class="geo-acciones" id="reponer"><button data-k="r">Volver a agarrar una</button></div>
     <div class="geo-estado"><span class="glosa" id="glosa">Cada una explica el domingo entero. Ninguna lo cambia.</span></div>
@@ -232,7 +232,7 @@
 
   <div class="aviso">
     <span class="aviso-label">Una advertencia, y va en serio</span>
-    <p>Este umbral pide soltar unos segundos, no instalarse. Si al bajar el reproche aparece algo que no podés sostener &mdash;una tristeza que no cede, la sensación de que no vale la pena estar&mdash;, eso no se trabaja leyendo.</p>
+    <p>Este umbral pide soltar unos segundos, no instalarse. Si al bajar el reproche aparece algo que no puedes sostener &mdash;una tristeza que no cede, la sensación de que no vale la pena estar&mdash;, eso no se trabaja leyendo.</p>
     <p>Se acompaña. Un profesional, un médico, alguien de confianza, esta semana. No es una versión más honda de este ejercicio: es otro terreno, y tiene su propio camino.</p>
   </div>
 
@@ -244,7 +244,7 @@
   </div>
 
   <div class="sendero">
-    <div class="paso"><div class="paso-nombre">Otra vez</div><p>Cuando te descubras armando el expediente &mdash;contra otro o contra vos&mdash;, soltá la manija <strong>diez segundos</strong> y quedate ahí. No hace falta comprender nada ni sentir nada en particular. Diez segundos sin culpable.</p></div>
+    <div class="paso"><div class="paso-nombre">Otra vez</div><p>Cuando te descubras armando el expediente &mdash;contra otro o contra ti&mdash;, suelta la manija <strong>diez segundos</strong> y quédate ahí. No hace falta comprender nada ni sentir nada en particular. Diez segundos sin culpable.</p></div>
     <div class="paso"><div class="paso-nombre">Cuando no salga</div><p>Vas a agarrar otra enseguida, casi sin notarlo. Está bien: <strong>darte cuenta de que agarraste una es haber soltado un instante.</strong> No hay manera de notarlo desde adentro de la acusación.</p></div>
     <div class="paso"><div class="paso-nombre">La trampa</div><p>Convertir el vacío en una exigencia nueva: <em>tendría que poder quedarme más tiempo</em>. El juez recicla cualquier material, incluso este umbral. Diez segundos son diez segundos.</p></div>
     <div class="paso guardar"><div class="paso-nombre">Guardar</div><p>Qué apareció cuando el reproche bajó. Una palabra sola: cansancio, pena, miedo, alivio. Sin explicación y sin adjetivos.</p></div>
@@ -294,7 +294,7 @@
       j:['Tu jefe','Nunca reconoció nada. Puede ser cierto y aun así no explica el domingo entero.'],
       p:['Tu padre','Tampoco reconoció nada. También puede ser cierto. Hace treinta años que lo es.'],
       e:['La época, la suerte','Nadie discute que influyen. Y no hay cómo reclamarles.'],
-      v:['Vos','El último que queda, y el más a mano. Con este se puede seguir toda la tarde sin que nadie proteste.']
+      v:['Tú','El último que queda, y el más a mano. Con este se puede seguir toda la tarde sin que nadie proteste.']
     };
     var sueltas=[];
     function pinta(){
@@ -310,7 +310,7 @@
       if(sueltas.length===4){
         h+='<p class="dicho" style="color:var(--oro);margin-top:1.4rem">No queda nadie.</p>'
           +'<p class="dicho" style="color:var(--blanco-humo)">Lo que hay ahora no acusa a nadie y no tiene forma. Una tristeza sin destinatario, un cansancio que no es de nada.</p>'
-          +'<p class="dicho" style="color:var(--gris-calido)">Quedáte ahí unos segundos, si podés. Después fijate qué tenés ganas de agarrar.</p>';
+          +'<p class="dicho" style="color:var(--gris-calido)">Quédate ahí unos segundos, si puedes. Después fíjate qué tienes ganas de agarrar.</p>';
       }
       panel.innerHTML=h;
     }

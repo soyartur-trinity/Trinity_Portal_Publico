@@ -196,21 +196,21 @@
   </div>
 
   <div class="bloque">
-    <p>Acá hay que desarmar una promesa que circula por todas partes y que este libro no va a hacer: la de que existe un centro verdadero esperando debajo del ruido, una versión auténtica de uno que estaría disponible si dejáramos de estorbarla.</p>
+    <p>Aquí hay que desarmar una promesa que circula por todas partes: la de que existe un centro verdadero esperando debajo del ruido, una versión auténtica de uno que estaría disponible si dejáramos de estorbarla.</p>
     <p>No hay tal cosa. Y prometerla tiene un costo que se paga en años: quien la cree se pasa la vida buscando el sitio al que debería regresar, en lugar de caminar hacia alguna parte.</p>
     <p><strong>Lo que hay es un centro de gravedad</strong>, y esa expresión conviene tomarla con precisión física. El centro de gravedad de un cuerpo no es una pieza que se pueda extraer: es dónde se concentra el peso. Se calcula desde afuera, después, y se desplaza cuando el cuerpo cambia de forma.</p>
   </div>
 
   <div class="geo" id="geo">
     <span class="geo-label">Dónde se forma</span>
-    <p class="geo-instruccion">Cada toque en el recuadro es una vez que pasaste por ahí. Poné unos cuantos, agrupados o dispersos, como te salga.</p>
+    <p class="geo-instruccion">Cada toque en el recuadro es una vez que pasaste por ahí. Pon unos cuantos, agrupados o dispersos, como te salga.</p>
     <div class="panel" style="min-height:auto;padding:1.2rem"><canvas id="lienzo" class="geo-lienzo" height="250"></canvas></div>
     <div class="geo-acciones" id="acciones"><button data-k="l">Empezar de nuevo</button></div>
     <div class="geo-estado"><span class="glosa" id="glosa">Al principio no hay centro. Es literal: no hay dónde ponerlo.</span></div>
   </div>
 
   <div class="bloque">
-    <p>Fijate en el orden de aparición, porque es toda la tesis del libro en una imagen. El centro no estaba antes de las pisadas: apareció después, y se corrió cada vez que cambiaste de zona. Ni preexistía ni se perdió. Se desplazó.</p>
+    <p>Fíjate en el orden de aparición, porque es toda la tesis del libro en una imagen. El centro no estaba antes de las pisadas: apareció después, y se corrió cada vez que cambiaste de zona. Ni preexistía ni se perdió. Se desplazó.</p>
     <p>Y una consecuencia práctica: no se pierde el centro por haberse ido lejos una vez. Se pierde &mdash;se corre, mejor dicho&mdash; cuando uno pasa muchas veces por otro lado. Es cuestión de frecuencia, no de episodios.</p>
   </div>
 
@@ -237,10 +237,10 @@
   </div>
 
   <div class="sendero">
-    <div class="paso"><div class="paso-nombre">Otra vez</div><p>Al girar, no te propongas volver a ser vos. Pensá en la dirección: <strong>hacia qué</strong>. Con el <em>hacia qué</em> alcanza; el <em>quién</em> se forma solo, y bastante después.</p></div>
-    <div class="paso"><div class="paso-nombre">Cuando no salga</div><p>Si no sabés hacia qué, elegí cualquiera de las direcciones que ya elegiste antes. No hace falta que sea la definitiva: hace falta que sea una.</p></div>
+    <div class="paso"><div class="paso-nombre">Otra vez</div><p>Al girar, no te propongas volver a ser tú. Piensa en la dirección: <strong>hacia qué</strong>. Con el <em>hacia qué</em> alcanza; el <em>quién</em> se forma solo, y bastante después.</p></div>
+    <div class="paso"><div class="paso-nombre">Cuando no salga</div><p>Si no sabes hacia qué, elige cualquiera de las direcciones que ya elegiste antes. No hace falta que sea la definitiva: hace falta que sea una.</p></div>
     <div class="paso"><div class="paso-nombre">La trampa</div><p>Buscar el centro verdadero antes de moverse. No hay ninguno aguardando, se forma con las pisadas &mdash; y mientras se lo busca, no se pisa. Es la trampa más espiritual de todas y por eso la más difícil de ver.</p></div>
-    <div class="paso guardar"><div class="paso-nombre">Guardar</div><p>Cada tanto, abrí el cuaderno entero y mirá el conjunto, no las líneas sueltas. Ahí está el sendero que no dibujaste y que hicieron tus pies.</p></div>
+    <div class="paso guardar"><div class="paso-nombre">Guardar</div><p>Cada tanto, abre el cuaderno entero y mira el conjunto, no las líneas sueltas. Ahí está el sendero que no dibujaste y que hicieron tus pies.</p></div>
   </div>
 
   <div class="perla">
@@ -306,8 +306,8 @@
       var cx=(ev.touches?ev.touches[0].clientX:ev.clientX)-r.left;
       var cy=(ev.touches?ev.touches[0].clientY:ev.clientY)-r.top;
       pasos.push({x:cx/r.width, y:cy/r.height});
-      if(pasos.length===4) glosa.textContent='Ahí apareció. No lo pusiste vos: lo puso el promedio de tus pisadas.';
-      else if(pasos.length>4) glosa.textContent='Y se corre. Cada vez que pasás por otra zona, el centro se muda un poco.';
+      if(pasos.length===4) glosa.textContent='Ahí apareció. No lo pusiste tú: lo puso el promedio de tus pisadas.';
+      else if(pasos.length>4) glosa.textContent='Y se corre. Cada vez que pasas por otra zona, el centro se muda un poco.';
       dib(); ev.preventDefault();
     }
     c.addEventListener('click',agrega);
