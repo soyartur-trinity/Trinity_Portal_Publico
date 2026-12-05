@@ -141,18 +141,18 @@
   <div class="bloque">
     <p>Y llegaste con una pregunta, que es siempre la misma y que no tiene nada de ingenua: <strong>¿cómo hago para sacarme esto?</strong> Es una pregunta razonable. Duele, molesta, ocupa lugar, arruina días enteros. Cualquiera querría sacárselo. Nadie llega pidiendo aprender a convivir con lo que lo tortura.</p>
     <p>Vamos a llegar a esa pregunta. Pero antes hay que mirar bien una palabra que dijiste sin pensarla: <em>esto</em>. Como si fuera una cosa. Una, sola, con contorno propio, separable del resto — algo que se pudiera agarrar con la mano y dejar afuera.</p>
-    <p>Casi nunca es así. En treinta años de escuchar gente no vi nunca una emoción que viniera sola. <strong>Vienen en constelación:</strong> enganchadas entre sí, sosteniéndose unas a otras, y con algo que se parece bastante a la vida propia. Nombrás una porque es la que hace más ruido. Las otras están, calladas, tirando desde el costado.</p>
+    <p>Casi nunca es así. Las emociones no vienen solas. <strong>Vienen en constelación:</strong> enganchadas entre sí, sosteniéndose unas a otras, y con algo que se parece bastante a la vida propia. Nombras una porque es la que hace más ruido. Las otras están, calladas, tirando desde el costado.</p>
   </div>
 
   <!-- ════ geometría: la constelación ════ -->
   <div class="geo" id="geo">
-    <span class="geo-label">La constelación · tocá la que trajiste</span>
-    <p class="geo-instruccion">Después, tirá de ella.</p>
+    <span class="geo-label">La constelación · toca la que trajiste</span>
+    <p class="geo-instruccion">Después, tira de ella.</p>
 
     <canvas class="geo-lienzo" id="lienzo" height="400"></canvas>
 
     <div class="geo-estado">
-      <span class="glosa" id="glosa">Tocá la que reconozcas como tuya.</span>
+      <span class="glosa" id="glosa">Toca la que reconozcas como tuya.</span>
     </div>
 
     <div class="geo-acciones">
@@ -173,16 +173,16 @@
 
   <div class="bloque">
     <p>Esto cambia la pregunta del principio. No porque la tuya esté mal hecha, sino porque pedía algo que la cosa misma no permite: <strong>no hay un hilo suelto que se pueda cortar sin mover el resto.</strong> Todo el que intentó arrancarse el enojo descubrió que abajo había miedo, y todo el que fue a buscar el miedo se encontró con que no venía solo tampoco.</p>
-    <p>Si ya leíste el Libro X, sabés además que hay un segundo problema: pelear con algo es alimentarlo. La atención que ponés en no sentir algo es exactamente la corriente que lo mantiene encendido.</p>
+    <p>Si ya leíste el Libro X, sabes además que hay un segundo problema: pelear con algo es alimentarlo. La atención que pones en no sentir algo es exactamente la corriente que lo mantiene encendido.</p>
   </div>
 
   <div class="puerta">
-    <a href="../10_El_Sentido_de_la_Vuelta/umbral_5_lo_que_tira.html">⟐ &nbsp;Si querés ver ese mecanismo con calma —el agua caliente y el suministro—, está en <em>Lo que tira</em>, Umbral V del Libro X. Este libro lo da por sabido.</a>
+    <a href="../10_El_Sentido_de_la_Vuelta/umbral_5_lo_que_tira.html">⟐ &nbsp;Si quieres ver ese mecanismo con calma —el agua caliente y el suministro—, está en <em>Lo que tira</em>, Umbral V del Libro X. Este libro lo da por sabido.</a>
   </div>
 
   <div class="bloque">
-    <p>Así que este libro no va a ofrecerte una técnica de extracción. No porque sea austero, sino porque esa técnica no existe, y buscarla es parte de lo que sostiene aquello que querés sacar.</p>
-    <p>Va a ofrecer otra cosa, y conviene que sepas desde ahora cuál es, para que no esperes lo que no va a llegar. <strong>Vamos a caminar la constelación entera.</strong> El enojo, la culpa, la sed. Después vamos a bajar, para ver qué hay debajo de las tres. Y recién ahí va a aparecer lo único que sí se puede hacer — que no es sacar nada, y que sin embargo cambia todo.</p>
+    <p>Buscar una técnica para extraerlo es parte de lo que sostiene aquello que quieres sacar.</p>
+      <p>Por eso este libro ofrece otra cosa. <strong>Vamos a caminar la constelación entera.</strong> El enojo, la culpa, la sed. Después vamos a bajar, para ver qué hay debajo de las tres. Y recién ahí va a aparecer lo único que sí se puede hacer — que no es sacar nada, y que sin embargo cambia todo.</p>
     <p>No es resignación. No es aceptar lo inaceptable. No es dejar de querer que las cosas sean distintas. Es otra cosa, más chica y más difícil, y no tiene nombre corto. Por eso hacen falta siete umbrales.</p>
   </div>
 
@@ -267,7 +267,7 @@
       e.preventDefault();
       cv.setPointerCapture(e.pointerId);
       if(sel!==i){ sel=i; revelado=false; dx=dy=tx=ty=0;
-        glosa.textContent='Ahora tirá de ella. Sin soltar.'; }
+        glosa.textContent='Ahora tira de ella. Sin soltar.'; }
       arrastrando=true;
       cv.dataset.ox=px; cv.dataset.oy=py;
     });
@@ -292,7 +292,7 @@
 
     bReiniciar.addEventListener('click', ()=>{
       sel=-1; revelado=false; arrastrando=false; dx=dy=tx=ty=0;
-      glosa.textContent='Tocá la que reconozcas como tuya.';
+      glosa.textContent='Toca la que reconozcas como tuya.';
     });
 
     function draw(){
