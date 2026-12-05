@@ -192,7 +192,7 @@
     <p>No por técnica ni por superioridad. Simplemente no contesta. Y la cosa se desinfla sola, en un minuto, como si nunca hubiera tenido de qué agarrarse.</p>
   </div>
   <div class="perla">
-    <p>La primera chispa no la elegís.<br>La hoguera sí.</p>
+    <p>La primera chispa no la eliges.<br>La hoguera sí.</p>
   </div>
   <div class="bloque">
     <p>Antes de sembrar hay que hacer lugar, y lo que más lugar ocupa suele ser esto. No porque el enojo sea malo: avisa cosas importantes, y el que no se enoja nunca casi siempre está pagando otro precio. Por lo que viene después.</p>
@@ -201,7 +201,7 @@
 
   <div class="geo" id="geo">
     <span class="geo-label">El enojo · ya se encendió</span>
-    <p class="geo-instruccion">Podés alimentarlo. O no hacer nada.</p>
+    <p class="geo-instruccion">Puedes alimentarlo. O no hacer nada.</p>
     <canvas class="geo-lienzo" id="lienzo" height="360"></canvas>
     <div class="geo-estado"><span class="glosa" id="glosa">Una llama chica. Empezó sola.</span></div>
     <div class="opciones" id="lenos">
@@ -220,7 +220,7 @@
     <p>Cada pensamiento que te da la razón<br>es un leño más.</p>
   </div>
   <div class="puerta">
-    <a href="../11_Atravesar/umbral_2_el_enojo_y_el_viento.html">&#10192; &nbsp;El enojo que ya se quedó tiene su propio umbral en <em>Atravesar</em>, Libro XI. Ahí se lo camina por dentro. Acá interesa lo otro: qué hacer con lo que lo enciende.</a>
+    <a href="../11_Atravesar/umbral_2_el_enojo_y_el_viento.html">&#10192; &nbsp;El enojo que ya se quedó tiene su propio umbral en <em>Atravesar</em>, Libro XI. Ahí se lo camina por dentro. Aquí interesa lo otro: qué hacer con lo que lo enciende.</a>
   </div>
   <div class="sep">&#10192; &nbsp; &#10192; &nbsp; &#10192;</div>
   <div class="bloque">
@@ -229,13 +229,13 @@
   </div>
 
   <div class="sendero">
-    <div class="paso"><div class="paso-nombre">Hoy</div><p>Una sola vez, cuando lo sientas subir, antes de la contestación que no vas a mandar, ponelo en tres palabras: <strong>hay bronca acá.</strong> Sin discutirla, sin justificarla. Y después hacé lo que ibas a hacer de todos modos.</p></div>
+    <div class="paso"><div class="paso-nombre">Hoy</div><p>Una sola vez, cuando lo sientas subir, antes de la contestación que no vas a mandar, ponlo en tres palabras: <strong>hay rabia aquí.</strong> Sin discutirla, sin justificarla. Y después haz lo que ibas a hacer de todos modos.</p></div>
     <div class="paso"><div class="paso-nombre">Cuando no salga</div><p>Si te diste cuenta al día siguiente de que estuviste enojado todo el día, eso es el gesto. Llegó tarde, pero llegó. La próxima va a llegar un poco antes.</p></div>
-    <div class="paso"><div class="paso-nombre">La trampa</div><p>Nombrarlo para que se vaya. Si a los cinco minutos revisás si bajó, volviste a pelear, con mejores modales. La llama se apaga sola cuando dejás de mirarla.</p></div>
-    <div class="paso guardar"><div class="paso-nombre">Guardar</div><p>Si hoy hubo una vez en que no pusiste el leño, anotá qué leño era. La frase exacta. Vas a ver que son siempre los mismos tres o cuatro.</p></div>
+    <div class="paso"><div class="paso-nombre">La trampa</div><p>Nombrarlo para que se vaya. Si a los cinco minutos revisas si bajó, volviste a pelear, con mejores modales. La llama se apaga sola cuando dejas de mirarla.</p></div>
+    <div class="paso guardar"><div class="paso-nombre">Guardar</div><p>Si hoy hubo una vez en que no pusiste el leño, anota qué leño era. La frase exacta. Vas a ver que son siempre los mismos tres o cuatro.</p></div>
   </div>
   <div class="perla">
-    <p>Si no le ponés nada, se apaga.<br>Probalo una vez.<br>Una sola.</p>
+    <p>Si no le pones nada, se apaga.<br>Pruébalo una vez.<br>Una sola.</p>
   </div>
 
   <div class="continuar">
@@ -320,7 +320,7 @@
     }
     document.getElementById('lenos').addEventListener('click',e=>{
       const b=e.target.closest('button'); if(!b||estado==='incendio') return;
-      if(estado==='apagado'){ glosa.textContent='Ya estaba apagado. Volvés a encenderlo vos.'; estado='vivo'; }
+      if(estado==='apagado'){ glosa.textContent='Ya estaba apagado. Vuelves a encenderlo tú.'; estado='vivo'; }
       nivel+=1; ultimo=Date.now(); avisado=false;
       lenos.push({off:(Math.random()-0.5)*54, ang:(Math.random()-0.5)*0.5});
       if(lenos.length>12) lenos.shift();
