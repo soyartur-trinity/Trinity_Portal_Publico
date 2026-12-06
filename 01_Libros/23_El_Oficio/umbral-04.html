@@ -215,6 +215,14 @@
   }
 
   /* comparar interactivo 04 */
+  .comparar-filas{display:grid; gap:1px; background:var(--separador); border:1px solid var(--separador); margin-top:1.2rem;}
+  .comparar-fila{display:grid; grid-template-columns:1fr auto auto; gap:1px; background:var(--separador);}
+  .comparar-fila p{margin:0; padding:1rem .9rem; background:var(--negro); font-size:.98rem; line-height:1.5; color:var(--gris-calido);}
+  .comparar-fila button{background:var(--negro); border:none; padding:.9rem .7rem; font-family:'Cormorant Garamond',serif;
+    font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--lejos); cursor:pointer; min-width:4.4rem;
+    transition:all .3s ease;}
+  .comparar-fila button:hover, .comparar-fila button:focus-visible{color:var(--blanco-humo);}
+  .comparar-fila button.si{color:var(--oro); background:rgba(201,168,76,.06);}
   .comparar{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--separador); border:1px solid var(--separador); margin-top:1.2rem;}
   .comparar > div{background:var(--negro); padding:1.2rem 1rem;}
   .comparar h4{font-family:'Cormorant Garamond',serif; font-weight:400; font-size:.84rem;
@@ -249,20 +257,20 @@
 
 <div class="escena">
   <p>Gustavo tiene cincuenta y un años y fue fotógrafo de estudio durante veinte. Estudio propio, en el centro de una ciudad del interior. Retratos, bodas, libros de quince años, comuniones, carnets de todo el mundo. Tenía un laboratorio propio donde revelaba y copiaba. Sabía hacer cosas con la luz que ya casi nadie sabe hacer. Su archivo tiene más de cuatro mil negativos, ordenados por año y por apellido.</p>
-  <p>En 2010 empezó a bajar. Primero se dejaron de encargar los carnets. Después las bodas: las parejas empezaron a contratar a un amigo con una cámara linda. Después los retratos: nadie iba al estudio a que le sacaran una foto. En 2014 cerró el local. En 2016 vendió el laboratorio.</p>
-  <p>Hoy Gustavo trabaja en una empresa que hace fotos de producto para catálogos online. Se llama <em>content creator</em> en su contrato. Fotografía miles de objetos por semana: zapatillas, mates, cargadores de celular. No tiene que pensar la luz, porque la luz es siempre la misma: un softbox a la izquierda, otro a la derecha, fondo blanco. No tiene que componer, porque la composición es siempre la misma: el objeto centrado. No tiene que esperar el momento, porque el momento es siempre ahora.</p>
-  <p>Cobra más que antes. Trabaja menos horas. Tiene obra social. Dice que está bien.</p>
+  <p>En 2010 empezó a bajar. Primero se dejaron de encargar los carnets. Después las bodas: las parejas empezaron a contratar a un amigo con una buena cámara. Después los retratos: nadie iba al estudio a que le sacaran una foto. En 2014 cerró el local. En 2016 vendió el laboratorio.</p>
+  <p>Hoy Gustavo trabaja en una empresa que hace fotos de producto para catálogos en línea. En su contrato figura como <em>creador de contenido</em>. Fotografía miles de objetos por semana: zapatillas, tazas, cargadores de celular. No tiene que pensar la luz, porque la luz es siempre la misma: un softbox a la izquierda, otro a la derecha, fondo blanco. No tiene que componer, porque la composición es siempre la misma: el objeto centrado. No tiene que esperar el momento, porque el momento es siempre ahora.</p>
+  <p>Cobra más que antes. Trabaja menos horas. Tiene seguro médico. Dice que está bien.</p>
   <p>Y sin embargo, cuando le preguntan si le gusta, contesta que sí, que es un trabajo tranquilo. Y después de un rato, si la conversación sigue, cuenta algo de cuando tenía el estudio.</p>
 </div>
 
-<div class="perla"><p>El trabajo nuevo es mejor.<br>Y no es el mismo.<br>Las dos cosas son verdad.</p></div>
+<div class="perla"><p>El trabajo nuevo paga mejor.<br>Y no es el mismo.<br>Las dos cosas son verdad.</p></div>
 
 <div class="bloque">
-  <p>Esto es lo que el umbral viene a trabajar, y es la parte del libro donde hay que caminar con cuidado, porque el terreno está lleno de lugares comunes.</p>
+  <p>Aquí hay que caminar con cuidado, porque el terreno está lleno de lugares comunes.</p>
   <p><strong>El trabajo nuevo no es peor que el viejo.</strong></p>
   <p>Gustavo cobra más, trabaja menos, tiene estabilidad. Su vida material mejoró. Podría, si quisiera, contar su historia como una historia de superación: el fotógrafo que se adaptó al cambio y encontró un nuevo lugar en el mundo. No es una mentira. Es un relato verdadero.</p>
   <p>Y hay otro relato verdadero, que es el que a Gustavo le sale cuando la conversación sigue: el del fotógrafo de estudio que ya no existe. Que no vuelve. Que no va a volver.</p>
-  <p>Los dos relatos son ciertos. Los dos relatos conviven en la misma persona, sin contradicción, aunque parezcan contradictorios desde afuera. Lo que hace el umbral es sostener los dos a la vez, sin que uno tape al otro.</p>
+  <p>Los dos relatos son ciertos. Los dos relatos conviven en la misma persona, sin contradicción, aunque parezcan contradictorios desde afuera. Se trata de sostener los dos a la vez, sin que uno tape al otro.</p>
 </div>
 
 <div class="bloque">
@@ -271,12 +279,12 @@
   <p>Cuando Gustavo hacía retratos, tenía que decidir cosas que hoy no decide. Cuánta luz, de qué lado, qué distancia, qué momento de la cara del otro. Tenía que esperar. Tenía que mirar. Tenía que equivocarse y volver a hacer. Cada foto era una decisión.</p>
   <p>Hoy no decide nada de eso. La luz está puesta, la composición está fijada, el momento es el mismo. Lo único que decide es cuándo apretar el botón. Y eso, en la práctica, no es una decisión: es una acción.</p>
   <p>Entonces hay algo que Gustavo no hace más, y que no es una tarea: <strong>es una facultad</strong>. La de decidir la forma de lo que sale. La de elegir la luz y el momento. La de equivocarse en el ejercicio de esa elección. El trabajo nuevo no pide eso. Y si un trabajo no lo pide, esa facultad deja de ejercerse, y lo que no se ejerce se atrofia.</p>
-  <p>Eso es lo que Gustavo no sabe decir del todo, y es lo que el libro viene a nombrar: no perdió el oficio. Perdió el ejercicio del oficio. Y con el ejercicio, empieza a perder también la capacidad.</p>
+  <p>Eso es lo que Gustavo no sabe decir del todo: no perdió el oficio. Perdió el ejercicio del oficio. Y con el ejercicio, empieza a perder también la capacidad.</p>
 </div>
 <div class="bloque">
-  <p>Y hay algo más que este umbral tiene que decir, para que no se lea como una queja contra el trabajo nuevo.</p>
+  <p>Y hay algo más, para que esto no se lea como una queja contra el trabajo nuevo.</p>
   <p><strong>El trabajo nuevo también exige cosas que el oficio viejo no pedía.</strong></p>
-  <p>Gustavo, en la empresa de fotos de producto, aprendió a trabajar con ritmo industrial. Aprende a sostener la atención durante ocho horas seguidas con pocos segundos por objeto. Aprendió a coordinar con un equipo en tiempo real. Aprendió a usar herramientas digitales que su oficio viejo no pedía. Aprendió a aceptar que su trabajo se mida por cantidad de piezas y no por calidad del resultado.</p>
+  <p>Gustavo, en la empresa de fotos de producto, aprendió a trabajar con ritmo industrial. Aprendió a sostener la atención durante ocho horas seguidas con pocos segundos por objeto. Aprendió a coordinar con un equipo en tiempo real. Aprendió a usar herramientas digitales que su oficio viejo no pedía. Aprendió a aceptar que su trabajo se mida por cantidad de piezas y no por calidad del resultado.</p>
   <p>Nada de eso es poco. Y todo eso no existía en su oficio de antes. Cambió un conjunto de facultades por otro. No hay comparación: hay sustitución. Y el problema no es el cambio. El problema es que <strong>lo que se sustituye no vuelve</strong>. Las facultades que deja de ejercer, las deja de tener.</p>
 </div>
 
@@ -290,40 +298,20 @@
 
 
 <div class="cita">
-  <p><em>El proceso no destruye por capricho: destruye porque está creando, y crea sobre lo que destruye.</em></p>
-  <cite><span class="obra">Joseph Schumpeter</span> &middot; Capitalismo, socialismo y democracia, 1942<br><small>(paráfrasis de la destrucción creadora)</small></cite>
+  <p><em>Destruye sin cesar lo antiguo y crea sin cesar lo nuevo. Este proceso de destrucción creadora es el hecho esencial del capitalismo.</em></p>
+  <cite><span class="obra">Joseph Schumpeter</span> &middot; Capitalismo, socialismo y democracia, cap. VII, 1942</cite>
 </div>
-<div class="puerta"><a href="../20_El_Ayudante/index.html">&#10192; <em>&#10192; Que el trabajo que aparece no lo reparte nadie y que lo que queda cuando todo se automatiza es la firma, se aborda en <strong>El ayudante</strong>. El libro entero,</em></a></div>
+<div class="puerta"><a href="../20_El_Ayudante/umbral-07.html">&#10192; <em>Qué sigue siendo tuyo cuando una herramienta hace buena parte del trabajo &mdash;no lo que solo tú puedes producir, sino aquello de lo que te haces cargo&mdash; se trabaja en <strong>El ayudante &middot; Umbral VII, Lo que sigue siendo tuyo</strong>.</em></a></div>
 
 <div class="geo" id="geo04">
   <span class="geo-label">Qué pedía el viejo trabajo</span>
-  <p class="geo-instruccion">Piensa en un trabajo que hayas tenido hace años y en el trabajo que tienes hoy. Abajo hay cuatro facultades que el trabajo viejo podía pedir. Marca cuál te pedía el viejo y cuál te pide el nuevo.</p>
+  <p class="geo-instruccion">Piensa en un trabajo que hayas tenido hace años y en el trabajo que tienes hoy. Abajo hay cuatro facultades que el trabajo viejo podía pedir. Para cada una, marca si la ejercías sobre todo en el trabajo de antes o si la ejerces en el de ahora.</p>
   <div class="panel">
-    <div class="comparar">
-      <div>
-        <h4>Antes</h4>
-        <p>Decidir la forma de lo que sale</p>
-        <p>Esperar el momento</p>
-        <p>Equivocarse y rehacer</p>
-        <p>Responder con el cuerpo</p>
-      </div>
-      <div>
-        <h4>Ahora</h4>
-        <p>Decidir la forma de lo que sale</p>
-        <p>Esperar el momento</p>
-        <p>Equivocarse y rehacer</p>
-        <p>Responder con el cuerpo</p>
-      </div>
-    </div>
-    <div class="comparar-botones" id="cm04">
-      <button type="button" data-v="A" data-fila="0">Antes</button>
-      <button type="button" data-v="H" data-fila="0">Ahora</button>
-      <button type="button" data-v="A" data-fila="1">Antes</button>
-      <button type="button" data-v="H" data-fila="1">Ahora</button>
-      <button type="button" data-v="A" data-fila="2">Antes</button>
-      <button type="button" data-v="H" data-fila="2">Ahora</button>
-      <button type="button" data-v="A" data-fila="3">Antes</button>
-      <button type="button" data-v="H" data-fila="3">Ahora</button>
+    <div class="comparar-filas" id="cm04">
+      <div class="comparar-fila"><p>Decidir la forma de lo que sale</p><button type="button" data-v="A" data-fila="0">Antes</button><button type="button" data-v="H" data-fila="0">Ahora</button></div>
+      <div class="comparar-fila"><p>Esperar el momento</p><button type="button" data-v="A" data-fila="1">Antes</button><button type="button" data-v="H" data-fila="1">Ahora</button></div>
+      <div class="comparar-fila"><p>Equivocarse y rehacer</p><button type="button" data-v="A" data-fila="2">Antes</button><button type="button" data-v="H" data-fila="2">Ahora</button></div>
+      <div class="comparar-fila"><p>Responder con el cuerpo</p><button type="button" data-v="A" data-fila="3">Antes</button><button type="button" data-v="H" data-fila="3">Ahora</button></div>
     </div>
     <button type="button" class="accion" title="Pulsa después de responder" id="b04" style="margin-top:1.4rem;" disabled>Ver resultado</button>
   </div>
@@ -337,7 +325,7 @@
 </div>
 <div class="cita">
   <p><em>Quien tiene oficio, tiene beneficio.</em></p>
-  <cite><span class="obra">Refrán</span> &middot; documentado en castellano desde el siglo XVI<br><small>(atribución a cotejar)</small></cite>
+  <cite><span class="obra">Refrán</span></cite>
 </div>
 
 <div class="sendero">
@@ -354,7 +342,7 @@
     <strong>2.</strong> Elige una sola facultad que ese trabajo viejo te pedía. No una tarea: una facultad. La de decidir algo, la de esperar algo, la de improvisar algo.<br>
     <strong>3.</strong> Pregúntate si tu trabajo de hoy te pide esa misma facultad. Anota la respuesta en una línea.<br>
     <strong>4.</strong> Si no te la pide, haz un pequeño ejercicio de esa facultad esta semana, fuera del trabajo. No para volver: para no perderla del todo.<br>
-    <strong>5.</strong> Anota cómo te fue. Casi siempre sale mal. Está bien: significa que la facultad todavía se puede recuperar. Cuando no sale mal, es que ya se perdió.</p>
+    <strong>5.</strong> Anota cómo te fue. Casi siempre sale torpe. Está bien: la torpeza dice que la facultad sigue ahí y se puede recuperar.</p>
   </div>
 
   <div class="paso">
@@ -374,12 +362,12 @@
 
   <div class="paso traslada">
     <span class="paso-nombre">Lo que no se traslada</span>
-    <p>Recuperar el oficio. No vuelve. La facultad sí se puede sostener con ejercicios chicos, pero el oficio como forma de vida no se recupera: el mundo donde ese oficio tenía lugar ya no existe. Lo que se puede hacer es <strong>no perder todas las facultades al mismo tiempo</strong>. Sostener una, dos, las que importen. Eso alcanza para que, si en algún momento hace falta, algo del oficio esté ahí.</p>
+    <p>Recuperar el oficio. No vuelve. La facultad sí se puede sostener con ejercicios pequeños, pero el oficio como forma de vida no se recupera: el mundo donde ese oficio tenía lugar ya no existe. Lo que se puede hacer es <strong>no perder todas las facultades al mismo tiempo</strong>. Sostener una, dos, las que importen. Eso alcanza para que, si en algún momento hace falta, algo del oficio esté ahí.</p>
   </div>
 </div>
 
 <div class="bloque">
-  <p><span class="rotulo">Y si vuelve</span>Va a volver. La próxima vez que ejercites algo que sabías hacer hace años, la tentación de notar que ya no te sale igual va a estar ahí. Cuando pase, no hagas nada distinto: anota qué facultad era. La cantidad de veces que anotas es el mecanismo.</p>
+  <p><span class="rotulo">Y si vuelve</span>Va a volver. La próxima vez que ejercites algo que sabías hacer hace años, la tentación de dejarlo porque ya no te sale igual va a estar ahí. Cuando pase, no hagas nada distinto: anota qué facultad era. La cantidad de veces que anotas es el mecanismo.</p>
 </div>
 
 <div class="continuar">
@@ -419,7 +407,7 @@
       });
       var lectura = '';
       if(ahora === 0){
-        lectura = 'Marcaste las cuatro facultades como del trabajo viejo. Eso significa que el trabajo nuevo no te pide ninguna de esas cosas. Ese es el punto del umbral: no perdiste el oficio, dejaste de ejercerlo. Y lo que no se ejerce se atrofia.';
+        lectura = 'Marcaste las cuatro facultades como del trabajo viejo. Eso significa que el trabajo nuevo no te pide ninguna de esas cosas. Ese es el punto: no perdiste el oficio, dejaste de ejercerlo. Y lo que no se ejerce se atrofia.';
       } else if(ahora <= 1){
         lectura = 'Marcaste <strong>' + ahora + '</strong> de las cuatro como del trabajo nuevo. La mayoría de las facultades del oficio viejo no se piden en el trabajo actual. Cada una de esas representa una capacidad que dejas de ejercer. No se pierde de un día para otro: se pierde por falta de uso.';
       } else if(ahora <= 2){
