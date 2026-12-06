@@ -11,10 +11,10 @@
     --negro:       #0d0c0b;
     --oro:         #c9a84c;
     --oro-ambar:   #d4a843;
-    --oro-tenue:   #8a6f35;
+    --oro-tenue:   #a88a4e;
     --oro-polvo:   #3a2e18;
     --blanco-humo: #e8e0d0;
-    --gris-calido: #9a9080;
+    --gris-calido: #c4bba9;
     --separador:   #2a2418;
   }
 
@@ -578,6 +578,11 @@
   .laterales .puerta a{font-family:'Cormorant Garamond',serif; font-style:italic; font-size:1.02em;
     line-height:1.6; color:#a88a4e; text-decoration:none; transition:color .3s ease;}
   .laterales .puerta a:hover, .laterales .puerta a:focus-visible{color:var(--oro);}
+/* Lectura en línea (6 de diciembre de 2026) */
+  .nav a, .nav span, .numero, .cue span, .contador, .continuar-label, .continuar-flecha, .pie span,
+  .geo-acciones button, .accion, .dicho p{color:var(--oro-tenue);}
+  .nav a:hover, .nav a:focus-visible, .accion:hover:not(:disabled){color:var(--oro);}
+  .accion:disabled{color:var(--lejos);}
 </style>
 <script src="../../assets/lectura-movil.js" defer></script>
 </head>

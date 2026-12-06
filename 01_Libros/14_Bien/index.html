@@ -24,9 +24,9 @@
 
   :root{
     --negro:#0d0c0b; --oro:#c9a84c; --ambar:#d4a843;
-    --oro-tenue:#8a6f35; --oro-polvo:#3a2e18;
-    --blanco-humo:#e8e0d0; --gris-calido:#9a9080; --separador:#2a2418;
-    --lejos:#6b6560; --brasa:#c46a3a; --frio:#6b7a80;
+    --oro-tenue:#a88a4e; --oro-polvo:#3a2e18;
+    --blanco-humo:#e8e0d0; --gris-calido:#c4bba9; --separador:#2a2418;
+    --lejos:#8a837b; --brasa:#c46a3a; --frio:#6b7a80;
   }
   *{margin:0;padding:0;box-sizing:border-box;}
   html{scroll-behavior:smooth;}
@@ -247,6 +247,11 @@
     font-family:'Cormorant Garamond',serif; font-size:1.28rem; letter-spacing:.02em;}
   .umbral:hover .u-txt strong{color:var(--oro);}
   .u-flecha{color:var(--oro-polvo); text-align:right;}
+/* Lectura en línea (6 de diciembre de 2026) */
+  .nav a, .nav span, .numero, .cue span, .contador, .continuar-label, .continuar-flecha, .pie span,
+  .geo-acciones button, .accion, .dicho p{color:var(--oro-tenue);}
+  .nav a:hover, .nav a:focus-visible, .accion:hover:not(:disabled){color:var(--oro);}
+  .accion:disabled{color:var(--lejos);}
 </style>
 <script src="../../assets/lectura-movil.js" defer></script>
 </head>
