@@ -1,0 +1,506 @@
+{
+ "cuenta_windsor": "171138",
+ "conector": "youtube",
+ "accion": "upload_video",
+ "ya_subidos": [
+  1
+ ],
+ "shorts": {
+  "1": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/01-no-tienes-que-volverte.mp4",
+   "title": "No tienes que volverte otro. Tienes que recordar quién mira.",
+   "description": "No tienes que volverte otro. Tienes que recordar quién mira.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-01T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "2": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/02-si-yo-no-soy.mp4",
+   "title": "Si yo no soy para mí, ¿quién será para mí? Y si soy solo para mí, ¿qué soy? Y si no es…",
+   "description": "Si yo no soy para mí, ¿quién será para mí? Y si soy solo para mí, ¿qué soy? Y si no es ahora, ¿cuándo?\n— Pirkei Avot\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-02T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "3": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/03-la-voz-mas-dificil.mp4",
+   "title": "La voz más difícil de reconocer no es la que grita: es la que suena razonable y nunca llega…",
+   "description": "La voz más difícil de reconocer no es la que grita: es la que suena razonable y nunca llega tarde.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-03T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "4": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/04-con-los-demas-ya.mp4",
+   "title": "Con los demás ya sabes ser sabio. Prueba ser tu propio amigo.",
+   "description": "Con los demás ya sabes ser sabio. Prueba ser tu propio amigo.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-04T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "5": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/05-no-todas-las-voces.mp4",
+   "title": "No todas las voces interiores mienten, pero ninguna dice toda la verdad.",
+   "description": "No todas las voces interiores mienten, pero ninguna dice toda la verdad.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-05T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "6": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/06-cada-voz-nacio-de.mp4",
+   "title": "Cada voz nació de un momento de tu historia. Cada una intentó, a su manera, protegerte o…",
+   "description": "Cada voz nació de un momento de tu historia. Cada una intentó, a su manera, protegerte o guiarte.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-06T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "7": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/07-las-voces-pueden-seguir.mp4",
+   "title": "Las voces pueden seguir hablando. Lo que cambia todo es que alguien las escuche.",
+   "description": "Las voces pueden seguir hablando. Lo que cambia todo es que alguien las escuche.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-07T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "8": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/08-lo-que-se-silencia.mp4",
+   "title": "Lo que se silencia vuelve. Lo que se escucha, transforma.",
+   "description": "Lo que se silencia vuelve. Lo que se escucha, transforma.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-08T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "9": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/09-todos-quieren-vivir-felices.mp4",
+   "title": "Todos quieren vivir felices, pero cuando se trata de ver con claridad qué es lo que hace…",
+   "description": "Todos quieren vivir felices, pero cuando se trata de ver con claridad qué es lo que hace feliz una vida, andan a tientas.\n— Séneca\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-09T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "10": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/10-cuando-dejas-de-responderle.mp4",
+   "title": "Cuando dejas de responderle a la voz y empiezas a preguntarle, el giro es pequeño. Sus…",
+   "description": "Cuando dejas de responderle a la voz y empiezas a preguntarle, el giro es pequeño. Sus consecuencias, no.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-10T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "11": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/11-la-parte-de-ti.mp4",
+   "title": "La parte de ti que más te avergüenza es la que más necesita ser entendida. No justificada…",
+   "description": "La parte de ti que más te avergüenza es la que más necesita ser entendida. No justificada ni eliminada: entendida.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-11T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "12": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/12-mirar-no-es-alejarse.mp4",
+   "title": "Mirar no es alejarse. Es dejarle espacio a lo que duele.",
+   "description": "Mirar no es alejarse. Es dejarle espacio a lo que duele.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-12T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "13": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/13-puedes-estar-triste-y.mp4",
+   "title": "Puedes estar triste y saber que lo estás. En esa distancia ocurre la transformación.",
+   "description": "Puedes estar triste y saber que lo estás. En esa distancia ocurre la transformación.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-13T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "14": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/14-no-es-pequena-lastima.mp4",
+   "title": "No es pequeña lástima y confusión que, por nuestra culpa, no entendamos a nosotros mismos…",
+   "description": "No es pequeña lástima y confusión que, por nuestra culpa, no entendamos a nosotros mismos ni sepamos quién somos.\n— Teresa de Jesús\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-14T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "15": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/15-ver-sin-juzgar-es.mp4",
+   "title": "Ver sin juzgar es la forma más callada de amar.",
+   "description": "Ver sin juzgar es la forma más callada de amar.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-15T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "16": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/16-la-coherencia-no-significa.mp4",
+   "title": "La coherencia no significa nunca contradecirse. Significa que cuando te contradices, lo…",
+   "description": "La coherencia no significa nunca contradecirse. Significa que cuando te contradices, lo sabes. Y eso ya es distinto.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-16T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "17": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/17-el-observador-no-es.mp4",
+   "title": "El Observador no es una voz más del parlamento interior. Es el espacio en el que el…",
+   "description": "El Observador no es una voz más del parlamento interior. Es el espacio en el que el parlamento se reúne.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-17T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "18": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/18-a-veces-lo-que.mp4",
+   "title": "A veces lo que te despierta no lo elegiste. Lo que haces después, sí.",
+   "description": "A veces lo que te despierta no lo elegiste. Lo que haces después, sí.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-18T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "19": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/19-no-importa-lo-que.mp4",
+   "title": "No importa lo que nosotros esperamos de la vida, sino lo que la vida espera de nosotros.",
+   "description": "No importa lo que nosotros esperamos de la vida, sino lo que la vida espera de nosotros.\n— Viktor Frankl\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-19T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "20": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/20-no-eres-una-sola.mp4",
+   "title": "No eres una sola persona que cambia con el tiempo. Eres varias que conviven, negocian y a…",
+   "description": "No eres una sola persona que cambia con el tiempo. Eres varias que conviven, negocian y a veces no se hablan.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-20T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "21": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/21-no-hay-que-dejar.mp4",
+   "title": "No hay que dejar de vivir para empezar a ver.",
+   "description": "No hay que dejar de vivir para empezar a ver.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-21T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "22": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/22-no-necesitas-resolver-tus.mp4",
+   "title": "No necesitas resolver tus contradicciones para vivir bien. Basta con habitarlas sin que te…",
+   "description": "No necesitas resolver tus contradicciones para vivir bien. Basta con habitarlas sin que te paralicen.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-22T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "23": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/23-nos-hacemos-constructores-construyendo.mp4",
+   "title": "…nos hacemos constructores construyendo casas, y citaristas tocando la cítara; así también…",
+   "description": "…nos hacemos constructores construyendo casas, y citaristas tocando la cítara; así también nos hacemos justos practicando la justicia.\n— Aristóteles\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-23T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "24": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/24-lo-de-siempre-no.mp4",
+   "title": "Lo de siempre no es lo mismo cuando alguien lo mira.",
+   "description": "Lo de siempre no es lo mismo cuando alguien lo mira.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-24T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "25": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/25-cuando-dos-partes-tuyas.mp4",
+   "title": "Cuando dos partes tuyas chocan, la salida no está en cuál tiene razón, sino en lo que a…",
+   "description": "Cuando dos partes tuyas chocan, la salida no está en cuál tiene razón, sino en lo que a cada una le falta.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-25T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "26": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/26-comenzaste-buscando-silenciar-las.mp4",
+   "title": "Comenzaste buscando silenciar las voces para encontrar la paz. Terminas abrazando todas las…",
+   "description": "Comenzaste buscando silenciar las voces para encontrar la paz. Terminas abrazando todas las voces y encontrando que la paz eres tú.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-26T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "27": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/27-no-hace-falta-despertar.mp4",
+   "title": "No hace falta despertar para todo. Alcanza con estar presente en las curvas.",
+   "description": "No hace falta despertar para todo. Alcanza con estar presente en las curvas.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-27T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "28": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/28-el-observador-no-es.mp4",
+   "title": "El observador no es un lugar al que llegas. Es un gesto que repites.",
+   "description": "El observador no es un lugar al que llegas. Es un gesto que repites.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-28T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "29": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/29-ve-sientate-en-tu.mp4",
+   "title": "Ve, siéntate en tu celda, y tu celda te enseñará todo.",
+   "description": "Ve, siéntate en tu celda, y tu celda te enseñará todo.\n— Padres del desierto\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-29T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "30": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/30-el-ruido-de-la.mp4",
+   "title": "El ruido de la mente anuncia que algo espera ser escuchado. El error es confundirlo con la…",
+   "description": "El ruido de la mente anuncia que algo espera ser escuchado. El error es confundirlo con la respuesta.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-30T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  },
+  "31": {
+   "video_url": "https://raw.githubusercontent.com/soyartur-trinity/Trinity_Portal_Publico/difusion-videos/enero/31-despertar-no-te-cambia.mp4",
+   "title": "Despertar no te cambia la vida. Te pone dentro de ella.",
+   "description": "Despertar no te cambia la vida. Te pone dentro de ella.\n\nLibro del mes: La Voz Interior. Libre y gratuito, aquí: https://soyartur-trinity.github.io/Trinity_Portal_Publico/pdf/la-voz-interior/\n\n#vozinterior #psicologia #shorts",
+   "made_for_kids": false,
+   "privacy_status": "private",
+   "publish_at": "2027-01-31T19:00:00-03:00",
+   "category_id": "22",
+   "tags": [
+    "Campo Trinity",
+    "La Voz Interior",
+    "reflexiones",
+    "psicología",
+    "autoconocimiento"
+   ]
+  }
+ }
+}
